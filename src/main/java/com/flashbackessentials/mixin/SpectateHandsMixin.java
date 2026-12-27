@@ -32,7 +32,7 @@ public class SpectateHandsMixin {
             if (MountCamera.activeEntity() == null) {
                MinecraftClient client = MinecraftClient.getInstance();
                float delta = client.world != null && client.world.getTickManager().shouldSkipTick(spectated) ? 1.0F : tickDelta;
-               ((ItemInHandRendererExt)this).flashback$renderHandsWithItems(delta, matrices, consumers, spectated, light, null);
+               ((ItemInHandRendererExt)(Object)this).flashback$renderHandsWithItems(delta, matrices, consumers, spectated, light, null);
             }
          }
       }

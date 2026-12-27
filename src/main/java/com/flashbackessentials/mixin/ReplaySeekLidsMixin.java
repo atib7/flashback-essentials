@@ -20,7 +20,7 @@ public abstract class ReplaySeekLidsMixin {
    )
    private void flashbackessentials$closeLids(int tick, CallbackInfo ci) {
       try {
-         if (tick < ((ReplayServer)this).getReplayTick()) {
+         if (tick < ((ReplayServer)(Object)this).getReplayTick()) {
             LidReset.closeAll();
          }
       } catch (Throwable var4) {

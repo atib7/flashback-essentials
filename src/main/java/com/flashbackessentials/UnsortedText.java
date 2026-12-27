@@ -28,7 +28,7 @@ public final class UnsortedText implements VertexConsumerProvider {
             layer,
             l -> {
                try {
-                  RenderSetupAccessor s = (RenderSetupAccessor)((RenderLayerAccessor)l).flashbacktext$setup();
+                  RenderSetupAccessor s = (RenderSetupAccessor)(Object)((RenderLayerAccessor)l).flashbacktext$setup();
                   return RenderLayer.of(
                      ((RenderLayerAccessor)l).flashbacktext$name(),
                      RenderSetupAccessor.flashbacktext$create(

@@ -22,7 +22,7 @@ public class EditorStateTimeMixin {
    )
    private void flashbacktext$remember(KeyframeHandler handler, float tick, long stamp, CallbackInfo ci) {
       if (handler instanceof MinecraftKeyframeHandler) {
-         FrameTime.applied((EditorState)this, tick);
+         FrameTime.applied((EditorState)(Object)this, tick);
       }
    }
 }

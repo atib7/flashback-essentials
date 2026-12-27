@@ -27,7 +27,7 @@ public class PovRecorderMixin {
       )}
    )
    private void flashbacktext$pov_tick(boolean close, CallbackInfo ci) {
-      PovRecorder.onTick((Recorder)this);
+      PovRecorder.onTick((Recorder)(Object)this);
    }
 
    @Inject(
@@ -37,6 +37,6 @@ public class PovRecorderMixin {
       at = {@At("HEAD")}
    )
    private void flashbacktext$pov_snapshot(Consumer<Packet<?>> packets, CallbackInfo ci) {
-      PovRecorder.onSnapshot((Recorder)this);
+      PovRecorder.onSnapshot((Recorder)(Object)this);
    }
 }

@@ -26,6 +26,6 @@ public class TrackEntityMatchMixin {
       )}
    )
    private void flashbackessentials$matchCamera(Consumer<Consumer<Keyframe>> update, CallbackInfo ci) {
-      TrackEntityMatch.row((TrackEntityKeyframe)this, update);
+      TrackEntityMatch.row((TrackEntityKeyframe)(Object)this, update);
    }
 }

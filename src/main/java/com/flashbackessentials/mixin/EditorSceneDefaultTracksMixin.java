@@ -21,7 +21,7 @@ public class EditorSceneDefaultTracksMixin {
    )
    private void flashbackessentials$defaultTracks(String name, CallbackInfo ci) {
       try {
-         DefaultTracks.addTo((EditorScene)this);
+         DefaultTracks.addTo((EditorScene)(Object)this);
       } catch (Throwable var4) {
          FlashbackEssentials.LOGGER.warn("Couldn't add the default tracks", var4);
       }

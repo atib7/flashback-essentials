@@ -19,7 +19,7 @@ public class PovBookPauseMixin {
       require = 0
    )
    private void flashbackessentials$pov_bookKeepsRunning(CallbackInfoReturnable<Boolean> cir) {
-      if ((this instanceof BookEditScreen || this instanceof BookSigningScreen || this instanceof BookScreen) && PovRecorder.keepBooksRunning()) {
+      if (((Object)this instanceof BookEditScreen || (Object)this instanceof BookSigningScreen || (Object)this instanceof BookScreen) && PovRecorder.keepBooksRunning()) {
          cir.setReturnValue(false);
       }
    }

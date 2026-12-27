@@ -63,7 +63,7 @@ public class FlashbackEssentials implements ClientModInitializer {
                Path oldDir = config.resolve("flashback-text");
                if (Files.isDirectory(oldDir)) {
                   try (Stream<Path> files = Files.walk(oldDir)) {
-                     for (Path from : files::iterator) {
+                     for (Path from : (Iterable<Path>)files::iterator) {
                         Path to = configDir.resolve(oldDir.relativize(from).toString());
                         if (Files.isDirectory(from)) {
                            Files.createDirectories(to);

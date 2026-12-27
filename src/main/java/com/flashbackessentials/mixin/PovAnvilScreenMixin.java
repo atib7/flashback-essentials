@@ -16,7 +16,7 @@ public class PovAnvilScreenMixin {
       require = 0
    )
    private void flashbackessentials$noRenameInReplay(String text, CallbackInfo ci) {
-      if (PovOverlay.owns((AnvilScreen)this)) {
+      if (PovOverlay.owns((AnvilScreen)(Object)this)) {
          ci.cancel();
       }
    }

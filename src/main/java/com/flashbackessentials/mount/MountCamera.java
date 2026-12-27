@@ -351,7 +351,7 @@ public final class MountCamera {
       if (from == target) {
          return true;
       } else {
-         for (ModelPart child : ((ModelPartAccessor)from).flashbacktext$children().values()) {
+         for (ModelPart child : ((ModelPartAccessor)(Object)from).flashbacktext$children().values()) {
             if (pathTo(child, target, path)) {
                return true;
             }

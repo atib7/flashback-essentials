@@ -799,7 +799,7 @@ public final class PovPanel {
          if (iconButton('\ue5cd', "remove", "Remove")) {
             ItemStack copy = editable(target, slot);
             Builder builder = new Builder(copy.getOrDefault(type, ItemEnchantmentsComponent.DEFAULT));
-            builder.remove(other -> other.equals(entry));
+            builder.remove(other -> other.equals(entryx));
             copy.set(type, builder.build());
             setFake(target, slot, copy);
          }
