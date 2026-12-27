@@ -207,7 +207,8 @@ public class TextKeyframe extends Keyframe {
       c.depth = Math.max(0.0F, (float)Hermite.value(values(keyframes, k -> (double)k.depth), tick));
 
       for (int i = 0; i < 3; i++) {
-         c.sideColor[i] = clamp01((float)Hermite.value(values(keyframes, k -> (double)k.sideColor[i]), tick));
+         int channel = i;
+         c.sideColor[i] = clamp01((float)Hermite.value(values(keyframes, k -> (double)k.sideColor[channel]), tick));
       }
 
       for (int i = 0; i < 3; i++) {
