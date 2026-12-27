@@ -24,3 +24,22 @@ tasks.register('printClasspath') {
     def files = configurations.compileClasspath
     doLast { files.each { println "CP ${it.absolutePath}" } }
 }
+
+// Libraries that Flashback ships inside its own jar are needed to compile against it.
+def bundled = layout.buildDirectory.dir('flashback-libs').get().asFile
+configurations.compileClasspath.files.findAll { it.name.toLowerCase().contains('flashback') && !it.name.contains('essentials') }.each { jar ->
+    copy { from(zipTree(jar)) { include 'META-INF/jars/*.jar' }; into bundled }
+}
+dependencies {
+    compileOnly fileTree(dir: bundled, include: '**/*.jar')
+    // Dear ImGui, which Flashback uses for its editor.
+    compileOnly 'io.github.spair:imgui-java-binding:1.86.11'
+}
+
+version = "2.6.0+${prop('mc')}"
+base { archivesName = 'flashback-essentials' }
+java { toolchain { languageVersion = JavaLanguageVersion.of(21) } }
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs << '-Xmaxerrs' << '3000'
+}

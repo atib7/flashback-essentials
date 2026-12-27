@@ -1,0 +1,18 @@
+"""Compile the add-on for one Minecraft version and keep the log."""
+import json, os, re, subprocess, sys, urllib.parse, urllib.request
+
+mc = os.environ["MC"]
+
+def get(url):
+    request = urllib.request.Request(url, headers={"User-Agent": "atib7/flashback-essentials-port"})
+    with urllib.request.urlopen(request) as response:
+        return response.read().decode()
+
+yarn = json.loads(get(f"https://meta.fabricmc.net/v2/versions/yarn/{mc}"))[0]["version"]
+listing = get("https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/maven-metadata.xml")
+fabric_api = [v for v in re.findall(r"<version>([^<]+)</version>", listing) if v.endswith("+" + mc)][-1]
+query = urllib.parse.urlencode({"game_versions": json.dumps([mc]), "loaders": '["fabric"]'})
+flashback = max(json.loads(get(f"https://api.modrinth.com/v2/project/flashback/version?{query}")),
+                key=lambda r: r["date_published"])["id"]
+sys.exit(subprocess.call(["bash", "./gradlew", "build", "--no-daemon", "--console=plain",
+                          f"-Pmc={mc}", f"-Pyarn={yarn}", f"-PfabricApi={fabric_api}", f"-Pflashback={flashback}"]))
