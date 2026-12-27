@@ -27,7 +27,7 @@ tasks.register('printClasspath') {
 
 // Libraries that Flashback ships inside its own jar are needed to compile against it.
 def bundled = layout.buildDirectory.dir('flashback-libs').get().asFile
-configurations.compileClasspath.files.findAll { it.name.toLowerCase().contains('flashback') && !it.name.contains('essentials') }.each { jar ->
+configurations.detachedConfiguration(dependencies.create("maven.modrinth:flashback:${prop('flashback')}")).files.each { jar ->
     copy { from(zipTree(jar)) { include 'META-INF/jars/*.jar' }; into bundled }
 }
 dependencies {
