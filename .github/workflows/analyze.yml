@@ -3,7 +3,7 @@ name: Analyze
 on:
   push:
     branches: [port]
-    paths: ["ci/analyze.py", ".github/workflows/analyze.yml"]
+    paths: ["build.gradle", "ci/analyze.py", ".github/workflows/analyze.yml"]
   workflow_dispatch:
 
 permissions:
