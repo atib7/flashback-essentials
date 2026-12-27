@@ -1,0 +1,3 @@
+yarn=1.21.8+build.1
+fabricApi=0.136.1+1.21.8
+flashback=FHcUcr9a (0.39.10)

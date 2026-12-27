@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "flashbackessentials",
+  "version": "2.6.0+1.21.11",
+  "name": "Flashback Essentials",
+  "description": "Quality of life add-on for the Flashback replay mod: 3D text in the world, POV recording (inventory, opened screens, mouse, chat) with fake items, camera mounts on players and entities, Visuals presets, composition guides and smoother keyframes.",
+  "authors": [
+    "Ceohh"
+  ],
+  "contact": {
+    "sources": "https://github.com/JulerMC/flashback-text",
+    "issues": "https://discord.gg/BXv7Mx4vny"
+  },
+  "license": "MIT",
+  "icon": "assets/flashbacktext/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.flashbackessentials.FlashbackEssentials"
+    ]
+  },
+  "mixins": [
+    "flashbackessentials.mixins.json"
+  ],
+  "provides": [
+    "flashbacktext"
+  ],
+  "depends": {
+    "fabricloader": "\u003e\u003d0.16.0",
+    "minecraft": "~1.21.1",
+    "java": "\u003e\u003d21",
+    "flashback": "*",
+    "fabric-api": "*"
+  }
+}

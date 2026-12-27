@@ -1,0 +1,3 @@
+yarn=1.21.10+build.3
+fabricApi=0.138.4+1.21.10
+flashback=bogJfMGT (0.39.10)
