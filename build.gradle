@@ -1,0 +1,26 @@
+plugins {
+    id 'net.fabricmc.fabric-loom-remap' version '1.16.3'
+}
+
+repositories {
+    maven { url = 'https://api.modrinth.com/maven' }
+    mavenCentral()
+}
+
+def prop = { String name -> providers.gradleProperty(name).get() }
+
+dependencies {
+    minecraft "com.mojang:minecraft:${prop('mc')}"
+    mappings "net.fabricmc:yarn:${prop('yarn')}:v2"
+    modImplementation 'net.fabricmc:fabric-loader:0.19.3'
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${prop('fabricApi')}"
+    modImplementation "maven.modrinth:flashback:${prop('flashback')}"
+    if (providers.gradleProperty('decompile').isPresent()) {
+        modImplementation files('input/flashback-essentials-2.6.0-1.21.11.jar')
+    }
+}
+
+tasks.register('printClasspath') {
+    def files = configurations.compileClasspath
+    doLast { files.each { println "CP ${it.absolutePath}" } }
+}

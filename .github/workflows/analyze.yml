@@ -1,0 +1,45 @@
+name: Analyze
+
+on:
+  push:
+    branches: [port]
+    paths: ["ci/analyze.py", ".github/workflows/analyze.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        mc: ['1.21.4', '1.21.5', '1.21.8', '1.21.10', '1.21.11']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "21" }
+      - uses: gradle/actions/setup-gradle@v4
+      - env: { MC: "${{ matrix.mc }}" }
+        run: python3 ci/analyze.py 2>&1 | tee run.log; code=${PIPESTATUS[0]}; mkdir -p "out/$MC"; cp run.log "out/$MC/"; exit $code
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "${{ matrix.mc }}", path: out/ }
+
+  report:
+    needs: analyze
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/results, merge-multiple: true }
+      - name: Save results to the analysis branch
+        run: |
+          git checkout --orphan analysis
+          git rm -rfq .
+          cp -r /tmp/results/. .
+          git add -A -f
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Analysis of $GITHUB_SHA"
+          git push -f origin analysis
