@@ -13,6 +13,6 @@ mkdir -p run
 printf 'onboardAccessibility:false\nskipMultiplayerWarning:true\n' > run/options.txt
 export ALSOFT_DRIVERS=null
 timeout 600 xvfb-run -a -s "-screen 0 1280x720x24" \
-  ./gradlew runClient --no-daemon --console=plain $(cat gradle-args.txt) > smoke.log 2>&1
+  ./gradlew prodClient --no-daemon --console=plain $(cat gradle-args.txt) > smoke.log 2>&1
 cp smoke.log "out/$MC/smoke.log"
 grep -q "SMOKE: passed" smoke.log

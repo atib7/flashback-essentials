@@ -44,7 +44,12 @@ tasks.withType(JavaCompile).configureEach {
     options.compilerArgs << '-Xmaxerrs' << '3000'
 }
 
-// A development run does not unpack jars nested inside mods, so add them by hand.
-dependencies {
-    modLocalRuntime fileTree(dir: bundled, include: '**/*.jar')
+// Launches the built jar in a normal (non-development) client, as a player would run it.
+tasks.register('prodClient', net.fabricmc.loom.task.prod.ClientProductionRunTask) {
+    ['maven.modrinth:flashback:' + prop('flashback'),
+     'net.fabricmc.fabric-api:fabric-api:' + prop('fabricApi')].each { notation ->
+        def mod = dependencies.create(notation)
+        mod.transitive = false
+        mods.from(configurations.detachedConfiguration(mod))
+    }
 }

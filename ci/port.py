@@ -82,3 +82,10 @@ if patch < 10:
     swap(text, "render(WorldRenderContext context)", "render(VertexConsumerProvider consumers)")
     swap(text, "renderAll(context.gameRenderer().getCamera(), context.consumers(), new Matrix4f());",
          "renderAll(MinecraftClient.getInstance().gameRenderer.getCamera(), consumers, new Matrix4f());")
+
+
+if patch < 11:
+    # Camera.update took a BlockView before 1.21.11.
+    camera = "mixin/MountCameraMixin.java"
+    swap(camera, "World area", "net.minecraft.world.BlockView area")
+    swap(camera, "Lnet/minecraft/world/World;", "Lnet/minecraft/world/BlockView;", (ROOT / camera).read_text().count("Lnet/minecraft/world/World;"))
