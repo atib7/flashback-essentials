@@ -3,7 +3,7 @@ name: Build
 on:
   push:
     branches: [port]
-    paths: ["src/**", "build.gradle", "ci/build.py", ".github/workflows/build.yml"]
+    paths: ["src/**", "versions/**", "ci/port.py", "build.gradle", "ci/build.py", ".github/workflows/build.yml"]
   workflow_dispatch:
 
 permissions:

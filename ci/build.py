@@ -1,5 +1,5 @@
 """Compile the add-on for one Minecraft version and keep the log."""
-import json, os, re, subprocess, sys, urllib.parse, urllib.request
+import json, os, re, shutil, subprocess, sys, urllib.parse, urllib.request
 
 mc = os.environ["MC"]
 
@@ -14,5 +14,7 @@ fabric_api = [v for v in re.findall(r"<version>([^<]+)</version>", listing) if v
 query = urllib.parse.urlencode({"game_versions": json.dumps([mc]), "loaders": '["fabric"]'})
 flashback = max(json.loads(get(f"https://api.modrinth.com/v2/project/flashback/version?{query}")),
                 key=lambda r: r["date_published"])["id"]
+if mc != "1.21.11":
+    subprocess.check_call([sys.executable, "ci/port.py", mc])
 sys.exit(subprocess.call(["bash", "./gradlew", "build", "--no-daemon", "--console=plain",
                           f"-Pmc={mc}", f"-Pyarn={yarn}", f"-PfabricApi={fabric_api}", f"-Pflashback={flashback}"]))

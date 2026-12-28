@@ -1,0 +1,10 @@
+accessWidener v2 named
+accessible class net/minecraft/client/render/RenderLayer$MultiPhase
+accessible class net/minecraft/client/render/RenderLayer$MultiPhaseParameters
+accessible field net/minecraft/client/render/RenderLayer$MultiPhase pipeline Lcom/mojang/blaze3d/pipeline/RenderPipeline;
+accessible field net/minecraft/client/render/RenderLayer$MultiPhase phases Lnet/minecraft/client/render/RenderLayer$MultiPhaseParameters;
+accessible method net/minecraft/client/render/RenderLayer of (Ljava/lang/String;IZZLcom/mojang/blaze3d/pipeline/RenderPipeline;Lnet/minecraft/client/render/RenderLayer$MultiPhaseParameters;)Lnet/minecraft/client/render/RenderLayer$MultiPhase;
+accessible field net/minecraft/client/render/RenderLayer translucent Z
+accessible field net/minecraft/client/render/RenderLayer hasCrumbling Z
+accessible field net/minecraft/client/render/RenderLayer expectedBufferSize I
+accessible field net/minecraft/client/render/RenderPhase name Ljava/lang/String;
