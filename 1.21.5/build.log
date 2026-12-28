@@ -1,0 +1,1401 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.17.21
+
+Cannot remap getCurrentWorldOrServerName because it does not exist in any of the targets [] or their parents.
+
+> Task :compileJava
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:16: error: cannot find symbol
+import net.minecraft.client.font.EffectGlyph;
+                                ^
+  symbol:   class EffectGlyph
+  location: package net.minecraft.client.font
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:19: error: cannot find symbol
+import net.minecraft.client.font.GlyphBaker;
+                                ^
+  symbol:   class GlyphBaker
+  location: package net.minecraft.client.font
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:20: error: cannot find symbol
+import net.minecraft.client.font.GlyphProvider;
+                                ^
+  symbol:   class GlyphProvider
+  location: package net.minecraft.client.font
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:25: error: cannot find symbol
+import net.minecraft.client.font.TextRenderer.GlyphsProvider;
+                                             ^
+  symbol:   class GlyphsProvider
+  location: class TextRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:26: error: cannot find symbol
+import net.minecraft.text.StyleSpriteSource;
+                         ^
+  symbol:   class StyleSpriteSource
+  location: package net.minecraft.text
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:5: error: cannot find symbol
+import com.mojang.blaze3d.buffers.Std140Builder;
+                                 ^
+  symbol:   class Std140Builder
+  location: package com.mojang.blaze3d.buffers
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:6: error: cannot find symbol
+import com.mojang.blaze3d.buffers.Std140SizeCalculator;
+                                 ^
+  symbol:   class Std140SizeCalculator
+  location: package com.mojang.blaze3d.buffers
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:7: error: cannot find symbol
+import com.mojang.blaze3d.buffers.GpuBuffer.MappedView;
+                                           ^
+  symbol:   class MappedView
+  location: class GpuBuffer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:14: error: cannot find symbol
+import com.mojang.blaze3d.textures.GpuTextureView;
+                                  ^
+  symbol:   class GpuTextureView
+  location: package com.mojang.blaze3d.textures
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:18: error: cannot find symbol
+import net.minecraft.client.gl.MappableRingBuffer;
+                              ^
+  symbol:   class MappableRingBuffer
+  location: package net.minecraft.client.gl
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:36: error: cannot find symbol
+   private static MappableRingBuffer blurConfig;
+                  ^
+  symbol:   class MappableRingBuffer
+  location: class DofRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:37: error: cannot find symbol
+   private static MappableRingBuffer compositeConfig;
+                  ^
+  symbol:   class MappableRingBuffer
+  location: class DofRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:159: error: cannot find symbol
+      GpuTextureView target,
+      ^
+  symbol:   class GpuTextureView
+  location: class DofRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:161: error: cannot find symbol
+      GpuTextureView color,
+      ^
+  symbol:   class GpuTextureView
+  location: class DofRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:163: error: cannot find symbol
+      GpuTextureView depth,
+      ^
+  symbol:   class GpuTextureView
+  location: class DofRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:165: error: cannot find symbol
+      GpuTextureView blur,
+      ^
+  symbol:   class GpuTextureView
+  location: class DofRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPages.java:19: error: cannot find symbol
+import net.minecraft.client.gui.screen.ingame.BookSigningScreen;
+                                             ^
+  symbol:   class BookSigningScreen
+  location: package net.minecraft.client.gui.screen.ingame
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PageView.java:25: error: cannot find symbol
+import net.minecraft.client.gui.screen.ingame.BookSigningScreen;
+                                             ^
+  symbol:   class BookSigningScreen
+  location: package net.minecraft.client.gui.screen.ingame
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PageView.java:38: error: package net.minecraft.storage does not exist
+import net.minecraft.storage.NbtReadView;
+                            ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:8: error: cannot find symbol
+import com.mojang.blaze3d.textures.GpuTextureView;
+                                  ^
+  symbol:   class GpuTextureView
+  location: package com.mojang.blaze3d.textures
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:22: error: cannot find symbol
+import net.minecraft.client.render.ProjectionMatrix2;
+                                  ^
+  symbol:   class ProjectionMatrix2
+  location: package net.minecraft.client.render
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:23: error: cannot find symbol
+import net.minecraft.client.render.DiffuseLighting.Type;
+                                                  ^
+  symbol:   class Type
+  location: class DiffuseLighting
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:25: error: package net.minecraft.client.render.command does not exist
+import net.minecraft.client.render.command.OrderedRenderCommandQueueImpl;
+                                          ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:26: error: package net.minecraft.client.render.command does not exist
+import net.minecraft.client.render.command.RenderDispatcher;
+                                          ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:42: error: cannot find symbol
+   private static GpuTextureView textureView;
+                  ^
+  symbol:   class GpuTextureView
+  location: class ItemIcons
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:43: error: cannot find symbol
+   private static GpuTextureView depthView;
+                  ^
+  symbol:   class GpuTextureView
+  location: class ItemIcons
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:44: error: cannot find symbol
+   private static final ProjectionMatrix2 PROJECTION = new ProjectionMatrix2("flashback essentials items", -1000.0F, 1000.0F, true);
+                        ^
+  symbol:   class ProjectionMatrix2
+  location: class ItemIcons
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:10: error: package net.minecraft.client.render.command does not exist
+import net.minecraft.client.render.command.ModelCommandRenderer;
+                                          ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:11: error: package net.minecraft.client.render.command.OrderedRenderCommandQueueImpl does not exist
+import net.minecraft.client.render.command.OrderedRenderCommandQueueImpl.ModelCommand;
+                                                                        ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:29: error: type Model does not take parameters
+      Model<?> model,
+           ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:36: error: cannot find symbol
+      @Local(argsOnly = true) ModelCommand<?> command
+                              ^
+  symbol:   class ModelCommand
+  location: class MountModelCommandMixin
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/PovBookSignScreenAccessor.java:5: error: cannot find symbol
+import net.minecraft.client.gui.screen.ingame.BookSigningScreen;
+                                             ^
+  symbol:   class BookSigningScreen
+  location: package net.minecraft.client.gui.screen.ingame
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/HotkeyKeyboardMixin.java:7: error: cannot find symbol
+import net.minecraft.client.input.KeyInput;
+                                 ^
+  symbol:   class KeyInput
+  location: package net.minecraft.client.input
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/HotkeyKeyboardMixin.java:21: error: cannot find symbol
+   private void flashbackessentials$hotkeys(long window, int action, KeyInput input, CallbackInfo ci) {
+                                                                     ^
+  symbol:   class KeyInput
+  location: class HotkeyKeyboardMixin
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/DofGameRendererMixin.java:6: error: cannot find symbol
+import com.mojang.blaze3d.buffers.GpuBufferSlice;
+                                 ^
+  symbol:   class GpuBufferSlice
+  location: package com.mojang.blaze3d.buffers
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/DofGameRendererMixin.java:36: error: cannot find symbol
+      GpuBufferSlice fog,
+      ^
+  symbol:   class GpuBufferSlice
+  location: class DofGameRendererMixin
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/SpectateHandsMixin.java:9: error: package net.minecraft.client.render.command does not exist
+import net.minecraft.client.render.command.OrderedRenderCommandQueue;
+                                          ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/SpectateHandsMixin.java:26: error: cannot find symbol
+      float tickDelta, MatrixStack matrices, OrderedRenderCommandQueue consumers, ClientPlayerEntity player, int light, CallbackInfo ci
+                                             ^
+  symbol:   class OrderedRenderCommandQueue
+  location: class SpectateHandsMixin
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/NametagBehindBlocksMixin.java:12: error: package net.minecraft.client.render.command does not exist
+import net.minecraft.client.render.command.LabelCommandRenderer;
+                                          ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/WorldTextHookMixin.java:6: error: package net.minecraft.client.render.state does not exist
+import net.minecraft.client.render.state.WorldRenderState;
+                                        ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/WorldTextHookMixin.java:18: error: cannot find symbol
+                                         boolean translucent, WorldRenderState state, CallbackInfo ci) {
+                                                              ^
+  symbol:   class WorldRenderState
+  location: class WorldTextHookMixin
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountHideHelmetMixin.java:4: error: package net.minecraft.client.render.command does not exist
+import net.minecraft.client.render.command.OrderedRenderCommandQueue;
+                                          ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountHideHelmetMixin.java:23: error: cannot find symbol
+      MatrixStack matrices, OrderedRenderCommandQueue queue, ItemStack stack, EquipmentSlot slot, int light, BipedEntityRenderState state, CallbackInfo ci
+                            ^
+  symbol:   class OrderedRenderCommandQueue
+  location: class MountHideHelmetMixin
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/PovBookPauseMixin.java:7: error: cannot find symbol
+import net.minecraft.client.gui.screen.ingame.BookSigningScreen;
+                                             ^
+  symbol:   class BookSigningScreen
+  location: package net.minecraft.client.gui.screen.ingame
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountHideHeadItemMixin.java:4: error: package net.minecraft.client.render.command does not exist
+import net.minecraft.client.render.command.OrderedRenderCommandQueue;
+                                          ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountHideHeadItemMixin.java:21: error: cannot find symbol
+      MatrixStack matrices, OrderedRenderCommandQueue queue, int light, LivingEntityRenderState state, float limbAngle, float limbDistance, CallbackInfo ci
+                            ^
+  symbol:   class OrderedRenderCommandQueue
+  location: class MountHideHeadItemMixin
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:18: error: cannot find symbol
+@Mixin({ModelCommandRenderer.class})
+        ^
+  symbol: class ModelCommandRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/PovBookSignScreenAccessor.java:10: error: cannot find symbol
+@Mixin({BookSigningScreen.class})
+        ^
+  symbol: class BookSigningScreen
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/NametagBehindBlocksMixin.java:18: error: cannot find symbol
+@Mixin({LabelCommandRenderer.class})
+        ^
+  symbol: class LabelCommandRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mount/MountEditor.java:128: error: cannot find symbol
+         Vec3d camera = client.gameRenderer.getCamera().getCameraPos();
+                                                       ^
+  symbol:   method getCameraPos()
+  location: class Camera
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mount/MountKeyframeType.java:91: error: cannot find symbol
+            Vec3d camera = client.gameRenderer.getCamera().getCameraPos();
+                                                          ^
+  symbol:   method getCameraPos()
+  location: class Camera
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:227: error: cannot find symbol
+         new GlyphBaker(MinecraftClient.getInstance().getTextureManager(), Identifier.of("flashbacktext", "system_font_" + nextId++))
+             ^
+  symbol:   class GlyphBaker
+  location: class SystemFonts
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:230: error: cannot find symbol
+      return new TextRenderer(new GlyphsProvider() {
+                                  ^
+  symbol:   class GlyphsProvider
+  location: class SystemFonts
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:232: error: cannot find symbol
+         public GlyphProvider getGlyphs(StyleSpriteSource source) {
+                                        ^
+  symbol: class StyleSpriteSource
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:232: error: cannot find symbol
+         public GlyphProvider getGlyphs(StyleSpriteSource source) {
+                ^
+  symbol: class GlyphProvider
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:237: error: cannot find symbol
+         public EffectGlyph getRectangleGlyph() {
+                ^
+  symbol: class EffectGlyph
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:231: error: method does not override or implement a method from a supertype
+         @Override
+         ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:233: error: cannot find symbol
+            return storage.getGlyphs(false);
+                          ^
+  symbol:   method getGlyphs(boolean)
+  location: variable storage of type FontStorage
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:236: error: method does not override or implement a method from a supertype
+         @Override
+         ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/Guides.java:53: error: incompatible types: possible lossy conversion from double to float
+            float scale = 1 / window.getScaleFactor();
+                            ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/Guides.java:54: error: cannot find symbol
+            context.createNewRootLayer();
+                   ^
+  symbol:   method createNewRootLayer()
+  location: variable context of type DrawContext
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/Guides.java:55: error: cannot find symbol
+            context.getMatrices().pushMatrix();
+                                 ^
+  symbol:   method pushMatrix()
+  location: class MatrixStack
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/Guides.java:56: error: method scale in class MatrixStack cannot be applied to given types;
+            context.getMatrices().scale(scale, scale);
+                                 ^
+  required: float,float,float
+  found:    float,float
+  reason: actual and formal argument lists differ in length
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/Guides.java:59: error: cannot find symbol
+            context.getMatrices().popMatrix();
+                                 ^
+  symbol:   method popMatrix()
+  location: class MatrixStack
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/camera/CurrentView.java:16: error: cannot find symbol
+      return MinecraftClient.getInstance().gameRenderer.getCamera().getCameraPos();
+                                                                   ^
+  symbol:   method getCameraPos()
+  location: class Camera
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/camera/World.java:57: error: cannot find symbol
+         Vec3d camera = client.gameRenderer.getCamera().getCameraPos();
+                                                       ^
+  symbol:   method getCameraPos()
+  location: class Camera
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/camera/World.java:95: error: cannot find symbol
+      Vec3d p = MinecraftClient.getInstance().gameRenderer.getCamera().getCameraPos();
+                                                                      ^
+  symbol:   method getCameraPos()
+  location: class Camera
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/TextKeyframeType.java:74: error: cannot find symbol
+      Vec3d at = camera.getCameraPos().add(Vec3d.fromPolar(camera.getPitch(), camera.getYaw()).multiply(4.0));
+                       ^
+  symbol:   method getCameraPos()
+  location: variable camera of type Camera
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/TextEditor.java:353: error: cannot find symbol
+         Vec3d cam = MinecraftClient.getInstance().gameRenderer.getCamera().getCameraPos();
+                                                                           ^
+  symbol:   method getCameraPos()
+  location: class Camera
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/WorldTextRenderer.java:74: error: cannot find symbol
+         Vec3d cam = camera.getCameraPos();
+                           ^
+  symbol:   method getCameraPos()
+  location: variable camera of type Camera
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DepthOfField.java:147: error: cannot find symbol
+            Vec3d cam = camera.getCameraPos();
+                              ^
+  symbol:   method getCameraPos()
+  location: variable camera of type Camera
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DepthOfField.java:158: error: cannot find symbol
+      Vec3d cam = camera.getCameraPos();
+                        ^
+  symbol:   method getCameraPos()
+  location: variable camera of type Camera
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DepthOfField.java:169: error: cannot find symbol
+         Vec3d from = camera.getCameraPos();
+                            ^
+  symbol:   method getCameraPos()
+  location: variable camera of type Camera
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:28: error: cannot find symbol
+   private static final int CONFIG_SIZE = new Std140SizeCalculator().putMat4f().putVec4().putVec4().putVec4().putVec4().putVec2().putVec2().putVec2().get();
+                                              ^
+  symbol:   class Std140SizeCalculator
+  location: class DofRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:54: error: cannot find symbol
+      return builder.withUniform("DofConfig", UniformType.UNIFORM_BUFFER).build();
+                                                         ^
+  symbol:   variable UNIFORM_BUFFER
+  location: class UniformType
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:79: error: cannot find symbol
+                  blurConfig = new MappableRingBuffer(() -> "Flashback Essentials depth of field blur", 130, CONFIG_SIZE);
+                                   ^
+  symbol:   class MappableRingBuffer
+  location: class DofRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:80: error: cannot find symbol
+                  compositeConfig = new MappableRingBuffer(() -> "Flashback Essentials depth of field", 130, CONFIG_SIZE);
+                                        ^
+  symbol:   class MappableRingBuffer
+  location: class DofRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:93: error: cannot find symbol
+                  low.getColorAttachmentView(),
+                     ^
+  symbol:   method getColorAttachmentView()
+  location: variable low of type SimpleFramebuffer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:95: error: cannot find symbol
+                  main.getColorAttachmentView(),
+                      ^
+  symbol:   method getColorAttachmentView()
+  location: variable main of type Framebuffer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:97: error: cannot find symbol
+                  main.getDepthAttachmentView(),
+                      ^
+  symbol:   method getDepthAttachmentView()
+  location: variable main of type Framebuffer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:107: error: cannot find symbol
+                  out.getColorAttachmentView(),
+                     ^
+  symbol:   method getColorAttachmentView()
+  location: variable out of type SimpleFramebuffer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:109: error: cannot find symbol
+                  main.getColorAttachmentView(),
+                      ^
+  symbol:   method getColorAttachmentView()
+  location: variable main of type Framebuffer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:111: error: cannot find symbol
+                  main.getDepthAttachmentView(),
+                      ^
+  symbol:   method getDepthAttachmentView()
+  location: variable main of type Framebuffer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:113: error: cannot find symbol
+                  low.getColorAttachmentView(),
+                     ^
+  symbol:   method getColorAttachmentView()
+  location: variable low of type SimpleFramebuffer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:143: error: cannot find symbol
+      try (MappedView view = encoder.mapBuffer(buffer, false, true)) {
+           ^
+  symbol:   class MappedView
+  location: class DofRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:143: error: cannot find symbol
+      try (MappedView view = encoder.mapBuffer(buffer, false, true)) {
+                                    ^
+  symbol:   method mapBuffer(GpuBuffer,boolean,boolean)
+  location: variable encoder of type CommandEncoder
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:144: error: cannot find symbol
+         Std140Builder.intoBuffer(view.data())
+         ^
+  symbol:   variable Std140Builder
+  location: class DofRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:170: error: cannot find symbol
+         RenderSystem.bindDefaultUniforms(pass);
+                     ^
+  symbol:   method bindDefaultUniforms(RenderPass)
+  location: class RenderSystem
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:171: error: no suitable method found for setUniform(String,GpuBuffer)
+         pass.setUniform("DofConfig", config);
+             ^
+    method RenderPass.setUniform(String,int...) is not applicable
+      (varargs mismatch; GpuBuffer cannot be converted to int)
+    method RenderPass.setUniform(String,float...) is not applicable
+      (varargs mismatch; GpuBuffer cannot be converted to float)
+    method RenderPass.setUniform(String,Matrix4f) is not applicable
+      (argument mismatch; GpuBuffer cannot be converted to Matrix4f)
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovSetup.java:24: error: incompatible types: incompatible parameter types in lambda expression
+            ScreenMouseEvents.afterMouseClick(screen).register((s, click, consumed) -> {
+                                                               ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPages.java:38: error: cannot find symbol
+         || screen instanceof BookSigningScreen
+                              ^
+  symbol:   class BookSigningScreen
+  location: class PovPages
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPages.java:75: error: cannot find symbol
+      } else if (screen instanceof BookSigningScreen signing) {
+                                   ^
+  symbol:   class BookSigningScreen
+  location: class PovPages
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovCreativeScreen.java:144: error: incompatible types: RenderPipeline cannot be converted to Function<Identifier,RenderLayer>
+            RenderPipelines.GUI_TEXTURED, this.tab.getTexture(), this.x, this.y, 0.0F, 0.0F, this.backgroundWidth, this.backgroundHeight, 256, 256
+                           ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovCreativeScreen.java:154: error: incompatible types: RenderPipeline cannot be converted to Function<Identifier,RenderLayer>
+               RenderPipelines.GUI_TEXTURED,
+                              ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovCreativeScreen.java:202: error: incompatible types: RenderPipeline cannot be converted to Function<Identifier,RenderLayer>
+      context.drawGuiTexture(RenderPipelines.GUI_TEXTURED, sprites[column], x, y, 26, 32);
+                                            ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PageView.java:66: error: cannot find symbol
+            yield page.signing ? new BookSigningScreen(book, puppet, Hand.MAIN_HAND, new ArrayList<>(page.texts)) : book;
+                                     ^
+  symbol:   class BookSigningScreen
+  location: class PageView
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PageView.java:86: error: cannot find symbol
+            copy.read(NbtReadView.create(ErrorReporter.EMPTY, level.getRegistryManager(), live.createNbt(level.getRegistryManager())));
+                                                      ^
+  symbol:   variable EMPTY
+  location: interface ErrorReporter
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PageView.java:86: error: cannot find symbol
+            copy.read(NbtReadView.create(ErrorReporter.EMPTY, level.getRegistryManager(), live.createNbt(level.getRegistryManager())));
+                      ^
+  symbol:   variable NbtReadView
+  location: class PageView
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PageView.java:155: error: cannot find symbol
+      } else if (this.screen instanceof BookSigningScreen signing) {
+                                        ^
+  symbol:   class BookSigningScreen
+  location: class PageView
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PageView.java:178: error: cannot find symbol
+      return this.kind == page.kind && (this.kind != 1 || this.screen instanceof BookSigningScreen == page.signing);
+                                                                                 ^
+  symbol:   class BookSigningScreen
+  location: class PageView
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:104: error: incompatible types: possible lossy conversion from double to float
+      float scale = settings.size == 0 ? 1.0F : (float)settings.size / client.getWindow().getScaleFactor();
+                                       ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:138: error: cannot find symbol
+      context.getMatrices().pushMatrix();
+                           ^
+  symbol:   method pushMatrix()
+  location: class MatrixStack
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:139: error: method scale in class MatrixStack cannot be applied to given types;
+      context.getMatrices().scale(scale, scale);
+                           ^
+  required: float,float,float
+  found:    float,float
+  reason: actual and formal argument lists differ in length
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:162: error: cannot find symbol
+         context.createNewRootLayer();
+                ^
+  symbol:   method createNewRootLayer()
+  location: variable context of type DrawContext
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:166: error: cannot find symbol
+      context.getMatrices().popMatrix();
+                           ^
+  symbol:   method popMatrix()
+  location: class MatrixStack
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:176: error: incompatible types: possible lossy conversion from double to float
+      float scale = settings.size == 0 ? 1.0F : (float)settings.size / client.getWindow().getScaleFactor();
+                                       ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:195: error: cannot find symbol
+      context.getMatrices().pushMatrix();
+                           ^
+  symbol:   method pushMatrix()
+  location: class MatrixStack
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:196: error: method scale in class MatrixStack cannot be applied to given types;
+      context.getMatrices().scale(scale, scale);
+                           ^
+  required: float,float,float
+  found:    float,float
+  reason: actual and formal argument lists differ in length
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:208: error: cannot find symbol
+         context.createNewRootLayer();
+                ^
+  symbol:   method createNewRootLayer()
+  location: variable context of type DrawContext
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:212: error: cannot find symbol
+      context.getMatrices().popMatrix();
+                           ^
+  symbol:   method popMatrix()
+  location: class MatrixStack
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:260: error: incompatible types: MatrixStack cannot be converted to Matrix3x2fStack
+         Matrix3x2fStack m = context.getMatrices();
+                                                ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:266: error: incompatible types: RenderPipeline cannot be converted to Function<Identifier,RenderLayer>
+               context.drawTexture(RenderPipelines.GUI_TEXTURED, PIXEL, -1, -1, 0.0F, 0.0F, 14, 21, 14, 21);
+                                                  ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:272: error: incompatible types: RenderPipeline cannot be converted to Function<Identifier,RenderLayer>
+               context.drawTexture(RenderPipelines.GUI_TEXTURED, DOT, 0, 0, 0.0F, 0.0F, 64, 64, 64, 64);
+                                                  ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:277: error: incompatible types: RenderPipeline cannot be converted to Function<Identifier,RenderLayer>
+               context.drawTexture(RenderPipelines.GUI_TEXTURED, ARROW, -8, -8, 0.0F, 0.0F, 64, 96, 64, 96);
+                                                  ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:289: error: cannot find symbol
+      context.createNewRootLayer();
+             ^
+  symbol:   method createNewRootLayer()
+  location: variable context of type DrawContext
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPanel.java:212: error: cannot find symbol
+      return p.getGameProfile().name() + (PovClient.state(p.getUuid()) != null ? "  ·  POV recorded" : "");
+                               ^
+  symbol:   method name()
+  location: class GameProfile
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPanel.java:346: error: cannot find symbol
+      ImGui.textUnformatted(target.getGameProfile().name());
+                                                   ^
+  symbol:   method name()
+  location: class GameProfile
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPanel.java:887: error: cannot find symbol
+      if (iconButton('\ue14f', "loadPreset", "Load into " + target.getGameProfile().name())) {
+                                                                                   ^
+  symbol:   method name()
+  location: class GameProfile
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:44: error: cannot find symbol
+   private static final ProjectionMatrix2 PROJECTION = new ProjectionMatrix2("flashback essentials items", -1000.0F, 1000.0F, true);
+                                                           ^
+  symbol:   class ProjectionMatrix2
+  location: class ItemIcons
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:142: error: cannot find symbol
+            GpuTextureView previousColor = RenderSystem.outputColorTextureOverride;
+            ^
+  symbol:   class GpuTextureView
+  location: class ItemIcons
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:142: error: cannot find symbol
+            GpuTextureView previousColor = RenderSystem.outputColorTextureOverride;
+                                                       ^
+  symbol:   variable outputColorTextureOverride
+  location: class RenderSystem
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:143: error: cannot find symbol
+            GpuTextureView previousDepth = RenderSystem.outputDepthTextureOverride;
+            ^
+  symbol:   class GpuTextureView
+  location: class ItemIcons
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:143: error: cannot find symbol
+            GpuTextureView previousDepth = RenderSystem.outputDepthTextureOverride;
+                                                       ^
+  symbol:   variable outputDepthTextureOverride
+  location: class RenderSystem
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:148: error: no suitable method found for createTexture(String,int,TextureFormat,int,int,int,int)
+                  texture = device.createTexture("Flashback Essentials item icons", 12, TextureFormat.RGBA8, 1024, 1024, 1, 1);
+                                  ^
+    method GpuDevice.createTexture(Supplier<String>,TextureFormat,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method GpuDevice.createTexture(String,TextureFormat,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:149: error: cannot find symbol
+                  textureView = device.createTextureView(texture);
+                                      ^
+  symbol:   method createTextureView(GpuTexture)
+  location: variable device of type GpuDevice
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:150: error: no suitable method found for createTexture(String,int,TextureFormat,int,int,int,int)
+                  depth = device.createTexture("Flashback Essentials item icons depth", 8, TextureFormat.DEPTH32, 1024, 1024, 1, 1);
+                                ^
+    method GpuDevice.createTexture(Supplier<String>,TextureFormat,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method GpuDevice.createTexture(String,TextureFormat,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:151: error: cannot find symbol
+                  depthView = device.createTextureView(depth);
+                                    ^
+  symbol:   method createTextureView(GpuTexture)
+  location: variable device of type GpuDevice
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:155: error: cannot find symbol
+               RenderSystem.outputColorTextureOverride = textureView;
+                           ^
+  symbol:   variable outputColorTextureOverride
+  location: class RenderSystem
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:156: error: cannot find symbol
+               RenderSystem.outputDepthTextureOverride = depthView;
+                           ^
+  symbol:   variable outputDepthTextureOverride
+  location: class RenderSystem
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:158: error: cannot find symbol
+               DiffuseLighting lighting = client.gameRenderer.getDiffuseLighting();
+                                                             ^
+  symbol:   method getDiffuseLighting()
+  location: variable gameRenderer of type GameRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:159: error: cannot find symbol
+               OrderedRenderCommandQueueImpl queue = client.gameRenderer.getEntityRenderCommandQueue();
+               ^
+  symbol:   class OrderedRenderCommandQueueImpl
+  location: class ItemIcons
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:159: error: cannot find symbol
+               OrderedRenderCommandQueueImpl queue = client.gameRenderer.getEntityRenderCommandQueue();
+                                                                        ^
+  symbol:   method getEntityRenderCommandQueue()
+  location: variable gameRenderer of type GameRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:160: error: cannot find symbol
+               RenderDispatcher dispatcher = client.gameRenderer.getEntityRenderDispatcher();
+               ^
+  symbol:   class RenderDispatcher
+  location: class ItemIcons
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:160: error: cannot find symbol
+               RenderDispatcher dispatcher = client.gameRenderer.getEntityRenderDispatcher();
+                                                                ^
+  symbol:   method getEntityRenderDispatcher()
+  location: variable gameRenderer of type GameRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:168: error: method clearColorAndDepthTextures in interface CommandEncoder cannot be applied to given types;
+                     device.createCommandEncoder().clearColorAndDepthTextures(texture, 0, depth, 1.0, x, 1024 - y - 32, 32, 32);
+                                                  ^
+  required: GpuTexture,int,GpuTexture,double
+  found:    GpuTexture,int,GpuTexture,double,int,int,int,int
+  reason: actual and formal argument lists differ in length
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:170: error: cannot find symbol
+                     cell.animated = STATE.isAnimated();
+                                          ^
+  symbol:   method isAnimated()
+  location: variable STATE of type ItemRenderState
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:171: error: cannot find symbol
+                     lighting.setShaderLights(STATE.isSideLit() ? Type.ITEMS_3D : Type.ITEMS_FLAT);
+                             ^
+  symbol:   method setShaderLights(STATE.isSi[...]_FLAT)
+  location: variable lighting of type DiffuseLighting
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:171: error: cannot find symbol
+                     lighting.setShaderLights(STATE.isSideLit() ? Type.ITEMS_3D : Type.ITEMS_FLAT);
+                                                                  ^
+  symbol:   variable Type
+  location: class ItemIcons
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:171: error: cannot find symbol
+                     lighting.setShaderLights(STATE.isSideLit() ? Type.ITEMS_3D : Type.ITEMS_FLAT);
+                                                                                  ^
+  symbol:   variable Type
+  location: class ItemIcons
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:175: error: cannot find symbol
+                     RenderSystem.enableScissorForRenderTypeDraws(x, 1024 - y - 32, 32, 32);
+                                 ^
+  symbol:   method enableScissorForRenderTypeDraws(int,int,int,int)
+  location: class RenderSystem
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:179: error: cannot find symbol
+                     RenderSystem.disableScissorForRenderTypeDraws();
+                                 ^
+  symbol:   method disableScissorForRenderTypeDraws()
+  location: class RenderSystem
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:188: error: cannot find symbol
+               RenderSystem.outputColorTextureOverride = previousColor;
+                           ^
+  symbol:   variable outputColorTextureOverride
+  location: class RenderSystem
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:189: error: cannot find symbol
+               RenderSystem.outputDepthTextureOverride = previousDepth;
+                           ^
+  symbol:   variable outputDepthTextureOverride
+  location: class RenderSystem
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountCameraMixin.java:62: error: cannot find symbol
+            if (client.player.getEntityPos().squaredDistanceTo(at) > 1.0E-6) {
+                             ^
+  symbol:   method getEntityPos()
+  location: variable player of type ClientPlayerEntity
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/PovBookPauseMixin.java:22: error: cannot find symbol
+      if (((Object)this instanceof BookEditScreen || (Object)this instanceof BookSigningScreen || (Object)this instanceof BookScreen) && PovRecorder.keepBooksRunning()) {
+                                                                             ^
+  symbol:   class BookSigningScreen
+  location: class PovBookPauseMixin
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+145 errors
+
+> Task :compileJava FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1798439044917.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/flashback-essentials/flashback-essentials/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+> Compilation failed; see the compiler output below.
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:29: error: type Model does not take parameters
+        Model<?> model,
+             ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/Guides.java:56: error: method scale in class MatrixStack cannot be applied to given types;
+              context.getMatrices().scale(scale, scale);
+                                   ^
+    required: float,float,float
+    found:    float,float
+    reason: actual and formal argument lists differ in length
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:139: error: method scale in class MatrixStack cannot be applied to given types;
+        context.getMatrices().scale(scale, scale);
+                             ^
+    required: float,float,float
+    found:    float,float
+    reason: actual and formal argument lists differ in length
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:196: error: method scale in class MatrixStack cannot be applied to given types;
+        context.getMatrices().scale(scale, scale);
+                             ^
+    required: float,float,float
+    found:    float,float
+    reason: actual and formal argument lists differ in length
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:168: error: method clearColorAndDepthTextures in interface CommandEncoder cannot be applied to given types;
+                       device.createCommandEncoder().clearColorAndDepthTextures(texture, 0, depth, 1.0, x, 1024 - y - 32, 32, 32);
+                                                    ^
+    required: GpuTexture,int,GpuTexture,double
+    found:    GpuTexture,int,GpuTexture,double,int,int,int,int
+    reason: actual and formal argument lists differ in length
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:171: error: no suitable method found for setUniform(String,GpuBuffer)
+           pass.setUniform("DofConfig", config);
+               ^
+      method RenderPass.setUniform(String,int...) is not applicable
+        (varargs mismatch; GpuBuffer cannot be converted to int)
+      method RenderPass.setUniform(String,float...) is not applicable
+        (varargs mismatch; GpuBuffer cannot be converted to float)
+      method RenderPass.setUniform(String,Matrix4f) is not applicable
+        (argument mismatch; GpuBuffer cannot be converted to Matrix4f)
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:148: error: no suitable method found for createTexture(String,int,TextureFormat,int,int,int,int)
+                    texture = device.createTexture("Flashback Essentials item icons", 12, TextureFormat.RGBA8, 1024, 1024, 1, 1);
+                                    ^
+      method GpuDevice.createTexture(Supplier<String>,TextureFormat,int,int,int) is not applicable
+        (actual and formal argument lists differ in length)
+      method GpuDevice.createTexture(String,TextureFormat,int,int,int) is not applicable
+        (actual and formal argument lists differ in length)
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:150: error: no suitable method found for createTexture(String,int,TextureFormat,int,int,int,int)
+                    depth = device.createTexture("Flashback Essentials item icons depth", 8, TextureFormat.DEPTH32, 1024, 1024, 1, 1);
+                                  ^
+      method GpuDevice.createTexture(Supplier<String>,TextureFormat,int,int,int) is not applicable
+        (actual and formal argument lists differ in length)
+      method GpuDevice.createTexture(String,TextureFormat,int,int,int) is not applicable
+        (actual and formal argument lists differ in length)
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/Guides.java:53: error: incompatible types: possible lossy conversion from double to float
+              float scale = 1 / window.getScaleFactor();
+                              ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovSetup.java:24: error: incompatible types: incompatible parameter types in lambda expression
+              ScreenMouseEvents.afterMouseClick(screen).register((s, click, consumed) -> {
+                                                                 ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovCreativeScreen.java:144: error: incompatible types: RenderPipeline cannot be converted to Function<Identifier,RenderLayer>
+              RenderPipelines.GUI_TEXTURED, this.tab.getTexture(), this.x, this.y, 0.0F, 0.0F, this.backgroundWidth, this.backgroundHeight, 256, 256
+                             ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovCreativeScreen.java:154: error: incompatible types: RenderPipeline cannot be converted to Function<Identifier,RenderLayer>
+                 RenderPipelines.GUI_TEXTURED,
+                                ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovCreativeScreen.java:202: error: incompatible types: RenderPipeline cannot be converted to Function<Identifier,RenderLayer>
+        context.drawGuiTexture(RenderPipelines.GUI_TEXTURED, sprites[column], x, y, 26, 32);
+                                              ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:104: error: incompatible types: possible lossy conversion from double to float
+        float scale = settings.size == 0 ? 1.0F : (float)settings.size / client.getWindow().getScaleFactor();
+                                         ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:176: error: incompatible types: possible lossy conversion from double to float
+        float scale = settings.size == 0 ? 1.0F : (float)settings.size / client.getWindow().getScaleFactor();
+                                         ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:260: error: incompatible types: MatrixStack cannot be converted to Matrix3x2fStack
+           Matrix3x2fStack m = context.getMatrices();
+                                                  ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:266: error: incompatible types: RenderPipeline cannot be converted to Function<Identifier,RenderLayer>
+                 context.drawTexture(RenderPipelines.GUI_TEXTURED, PIXEL, -1, -1, 0.0F, 0.0F, 14, 21, 14, 21);
+                                                    ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:272: error: incompatible types: RenderPipeline cannot be converted to Function<Identifier,RenderLayer>
+                 context.drawTexture(RenderPipelines.GUI_TEXTURED, DOT, 0, 0, 0.0F, 0.0F, 64, 64, 64, 64);
+                                                    ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:277: error: incompatible types: RenderPipeline cannot be converted to Function<Identifier,RenderLayer>
+                 context.drawTexture(RenderPipelines.GUI_TEXTURED, ARROW, -8, -8, 0.0F, 0.0F, 64, 96, 64, 96);
+                                                    ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:16: error: cannot find symbol
+  import net.minecraft.client.font.EffectGlyph;
+                                  ^
+    symbol:   class EffectGlyph
+    location: package net.minecraft.client.font
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:19: error: cannot find symbol
+  import net.minecraft.client.font.GlyphBaker;
+                                  ^
+    symbol:   class GlyphBaker
+    location: package net.minecraft.client.font
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:20: error: cannot find symbol
+  import net.minecraft.client.font.GlyphProvider;
+                                  ^
+    symbol:   class GlyphProvider
+    location: package net.minecraft.client.font
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:25: error: cannot find symbol
+  import net.minecraft.client.font.TextRenderer.GlyphsProvider;
+                                               ^
+    symbol:   class GlyphsProvider
+    location: class TextRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:26: error: cannot find symbol
+  import net.minecraft.text.StyleSpriteSource;
+                           ^
+    symbol:   class StyleSpriteSource
+    location: package net.minecraft.text
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:5: error: cannot find symbol
+  import com.mojang.blaze3d.buffers.Std140Builder;
+                                   ^
+    symbol:   class Std140Builder
+    location: package com.mojang.blaze3d.buffers
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:6: error: cannot find symbol
+  import com.mojang.blaze3d.buffers.Std140SizeCalculator;
+                                   ^
+    symbol:   class Std140SizeCalculator
+    location: package com.mojang.blaze3d.buffers
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:7: error: cannot find symbol
+  import com.mojang.blaze3d.buffers.GpuBuffer.MappedView;
+                                             ^
+    symbol:   class MappedView
+    location: class GpuBuffer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:14: error: cannot find symbol
+  import com.mojang.blaze3d.textures.GpuTextureView;
+                                    ^
+    symbol:   class GpuTextureView
+    location: package com.mojang.blaze3d.textures
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:18: error: cannot find symbol
+  import net.minecraft.client.gl.MappableRingBuffer;
+                                ^
+    symbol:   class MappableRingBuffer
+    location: package net.minecraft.client.gl
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:36: error: cannot find symbol
+     private static MappableRingBuffer blurConfig;
+                    ^
+    symbol:   class MappableRingBuffer
+    location: class DofRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:37: error: cannot find symbol
+     private static MappableRingBuffer compositeConfig;
+                    ^
+    symbol:   class MappableRingBuffer
+    location: class DofRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:159: error: cannot find symbol
+        GpuTextureView target,
+        ^
+    symbol:   class GpuTextureView
+    location: class DofRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:161: error: cannot find symbol
+        GpuTextureView color,
+        ^
+    symbol:   class GpuTextureView
+    location: class DofRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:163: error: cannot find symbol
+        GpuTextureView depth,
+        ^
+    symbol:   class GpuTextureView
+    location: class DofRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:165: error: cannot find symbol
+        GpuTextureView blur,
+        ^
+    symbol:   class GpuTextureView
+    location: class DofRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPages.java:19: error: cannot find symbol
+  import net.minecraft.client.gui.screen.ingame.BookSigningScreen;
+                                               ^
+    symbol:   class BookSigningScreen
+    location: package net.minecraft.client.gui.screen.ingame
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PageView.java:25: error: cannot find symbol
+  import net.minecraft.client.gui.screen.ingame.BookSigningScreen;
+                                               ^
+    symbol:   class BookSigningScreen
+    location: package net.minecraft.client.gui.screen.ingame
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:8: error: cannot find symbol
+  import com.mojang.blaze3d.textures.GpuTextureView;
+                                    ^
+    symbol:   class GpuTextureView
+    location: package com.mojang.blaze3d.textures
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:22: error: cannot find symbol
+  import net.minecraft.client.render.ProjectionMatrix2;
+                                    ^
+    symbol:   class ProjectionMatrix2
+    location: package net.minecraft.client.render
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:23: error: cannot find symbol
+  import net.minecraft.client.render.DiffuseLighting.Type;
+                                                    ^
+    symbol:   class Type
+    location: class DiffuseLighting
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:42: error: cannot find symbol
+     private static GpuTextureView textureView;
+                    ^
+    symbol:   class GpuTextureView
+    location: class ItemIcons
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:43: error: cannot find symbol
+     private static GpuTextureView depthView;
+                    ^
+    symbol:   class GpuTextureView
+    location: class ItemIcons
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:44: error: cannot find symbol
+     private static final ProjectionMatrix2 PROJECTION = new ProjectionMatrix2("flashback essentials items", -1000.0F, 1000.0F, true);
+                          ^
+    symbol:   class ProjectionMatrix2
+    location: class ItemIcons
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:36: error: cannot find symbol
+        @Local(argsOnly = true) ModelCommand<?> command
+                                ^
+    symbol:   class ModelCommand
+    location: class MountModelCommandMixin
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/PovBookSignScreenAccessor.java:5: error: cannot find symbol
+  import net.minecraft.client.gui.screen.ingame.BookSigningScreen;
+                                               ^
+    symbol:   class BookSigningScreen
+    location: package net.minecraft.client.gui.screen.ingame
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/HotkeyKeyboardMixin.java:7: error: cannot find symbol
+  import net.minecraft.client.input.KeyInput;
+                                   ^
+    symbol:   class KeyInput
+    location: package net.minecraft.client.input
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/HotkeyKeyboardMixin.java:21: error: cannot find symbol
+     private void flashbackessentials$hotkeys(long window, int action, KeyInput input, CallbackInfo ci) {
+                                                                       ^
+    symbol:   class KeyInput
+    location: class HotkeyKeyboardMixin
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/DofGameRendererMixin.java:6: error: cannot find symbol
+  import com.mojang.blaze3d.buffers.GpuBufferSlice;
+                                   ^
+    symbol:   class GpuBufferSlice
+    location: package com.mojang.blaze3d.buffers
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/DofGameRendererMixin.java:36: error: cannot find symbol
+        GpuBufferSlice fog,
+        ^
+    symbol:   class GpuBufferSlice
+    location: class DofGameRendererMixin
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/SpectateHandsMixin.java:26: error: cannot find symbol
+        float tickDelta, MatrixStack matrices, OrderedRenderCommandQueue consumers, ClientPlayerEntity player, int light, CallbackInfo ci
+                                               ^
+    symbol:   class OrderedRenderCommandQueue
+    location: class SpectateHandsMixin
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/WorldTextHookMixin.java:18: error: cannot find symbol
+                                           boolean translucent, WorldRenderState state, CallbackInfo ci) {
+                                                                ^
+    symbol:   class WorldRenderState
+    location: class WorldTextHookMixin
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountHideHelmetMixin.java:23: error: cannot find symbol
+        MatrixStack matrices, OrderedRenderCommandQueue queue, ItemStack stack, EquipmentSlot slot, int light, BipedEntityRenderState state, CallbackInfo ci
+                              ^
+    symbol:   class OrderedRenderCommandQueue
+    location: class MountHideHelmetMixin
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/PovBookPauseMixin.java:7: error: cannot find symbol
+  import net.minecraft.client.gui.screen.ingame.BookSigningScreen;
+                                               ^
+    symbol:   class BookSigningScreen
+    location: package net.minecraft.client.gui.screen.ingame
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountHideHeadItemMixin.java:21: error: cannot find symbol
+        MatrixStack matrices, OrderedRenderCommandQueue queue, int light, LivingEntityRenderState state, float limbAngle, float limbDistance, CallbackInfo ci
+                              ^
+    symbol:   class OrderedRenderCommandQueue
+    location: class MountHideHeadItemMixin
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:227: error: cannot find symbol
+           new GlyphBaker(MinecraftClient.getInstance().getTextureManager(), Identifier.of("flashbacktext", "system_font_" + nextId++))
+               ^
+    symbol:   class GlyphBaker
+    location: class SystemFonts
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:230: error: cannot find symbol
+        return new TextRenderer(new GlyphsProvider() {
+                                    ^
+    symbol:   class GlyphsProvider
+    location: class SystemFonts
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:28: error: cannot find symbol
+     private static final int CONFIG_SIZE = new Std140SizeCalculator().putMat4f().putVec4().putVec4().putVec4().putVec4().putVec2().putVec2().putVec2().get();
+                                                ^
+    symbol:   class Std140SizeCalculator
+    location: class DofRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:54: error: cannot find symbol
+        return builder.withUniform("DofConfig", UniformType.UNIFORM_BUFFER).build();
+                                                           ^
+    symbol:   variable UNIFORM_BUFFER
+    location: class UniformType
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:79: error: cannot find symbol
+                    blurConfig = new MappableRingBuffer(() -> "Flashback Essentials depth of field blur", 130, CONFIG_SIZE);
+                                     ^
+    symbol:   class MappableRingBuffer
+    location: class DofRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:80: error: cannot find symbol
+                    compositeConfig = new MappableRingBuffer(() -> "Flashback Essentials depth of field", 130, CONFIG_SIZE);
+                                          ^
+    symbol:   class MappableRingBuffer
+    location: class DofRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:143: error: cannot find symbol
+        try (MappedView view = encoder.mapBuffer(buffer, false, true)) {
+             ^
+    symbol:   class MappedView
+    location: class DofRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:144: error: cannot find symbol
+           Std140Builder.intoBuffer(view.data())
+           ^
+    symbol:   variable Std140Builder
+    location: class DofRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPages.java:38: error: cannot find symbol
+           || screen instanceof BookSigningScreen
+                                ^
+    symbol:   class BookSigningScreen
+    location: class PovPages
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPages.java:75: error: cannot find symbol
+        } else if (screen instanceof BookSigningScreen signing) {
+                                     ^
+    symbol:   class BookSigningScreen
+    location: class PovPages
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PageView.java:66: error: cannot find symbol
+              yield page.signing ? new BookSigningScreen(book, puppet, Hand.MAIN_HAND, new ArrayList<>(page.texts)) : book;
+                                       ^
+    symbol:   class BookSigningScreen
+    location: class PageView
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PageView.java:86: error: cannot find symbol
+              copy.read(NbtReadView.create(ErrorReporter.EMPTY, level.getRegistryManager(), live.createNbt(level.getRegistryManager())));
+                                                        ^
+    symbol:   variable EMPTY
+    location: interface ErrorReporter
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PageView.java:86: error: cannot find symbol
+              copy.read(NbtReadView.create(ErrorReporter.EMPTY, level.getRegistryManager(), live.createNbt(level.getRegistryManager())));
+                        ^
+    symbol:   variable NbtReadView
+    location: class PageView
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PageView.java:155: error: cannot find symbol
+        } else if (this.screen instanceof BookSigningScreen signing) {
+                                          ^
+    symbol:   class BookSigningScreen
+    location: class PageView
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PageView.java:178: error: cannot find symbol
+        return this.kind == page.kind && (this.kind != 1 || this.screen instanceof BookSigningScreen == page.signing);
+                                                                                   ^
+    symbol:   class BookSigningScreen
+    location: class PageView
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:44: error: cannot find symbol
+     private static final ProjectionMatrix2 PROJECTION = new ProjectionMatrix2("flashback essentials items", -1000.0F, 1000.0F, true);
+                                                             ^
+    symbol:   class ProjectionMatrix2
+    location: class ItemIcons
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:142: error: cannot find symbol
+              GpuTextureView previousColor = RenderSystem.outputColorTextureOverride;
+              ^
+    symbol:   class GpuTextureView
+    location: class ItemIcons
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:142: error: cannot find symbol
+              GpuTextureView previousColor = RenderSystem.outputColorTextureOverride;
+                                                         ^
+    symbol:   variable outputColorTextureOverride
+    location: class RenderSystem
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:143: error: cannot find symbol
+              GpuTextureView previousDepth = RenderSystem.outputDepthTextureOverride;
+              ^
+    symbol:   class GpuTextureView
+    location: class ItemIcons
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:143: error: cannot find symbol
+              GpuTextureView previousDepth = RenderSystem.outputDepthTextureOverride;
+                                                         ^
+    symbol:   variable outputDepthTextureOverride
+    location: class RenderSystem
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:155: error: cannot find symbol
+                 RenderSystem.outputColorTextureOverride = textureView;
+                             ^
+    symbol:   variable outputColorTextureOverride
+    location: class RenderSystem
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:156: error: cannot find symbol
+                 RenderSystem.outputDepthTextureOverride = depthView;
+                             ^
+    symbol:   variable outputDepthTextureOverride
+    location: class RenderSystem
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:159: error: cannot find symbol
+                 OrderedRenderCommandQueueImpl queue = client.gameRenderer.getEntityRenderCommandQueue();
+                 ^
+    symbol:   class OrderedRenderCommandQueueImpl
+    location: class ItemIcons
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:160: error: cannot find symbol
+                 RenderDispatcher dispatcher = client.gameRenderer.getEntityRenderDispatcher();
+                 ^
+    symbol:   class RenderDispatcher
+    location: class ItemIcons
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:171: error: cannot find symbol
+                       lighting.setShaderLights(STATE.isSideLit() ? Type.ITEMS_3D : Type.ITEMS_FLAT);
+                                                                    ^
+    symbol:   variable Type
+    location: class ItemIcons
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:171: error: cannot find symbol
+                       lighting.setShaderLights(STATE.isSideLit() ? Type.ITEMS_3D : Type.ITEMS_FLAT);
+                                                                                    ^
+    symbol:   variable Type
+    location: class ItemIcons
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:188: error: cannot find symbol
+                 RenderSystem.outputColorTextureOverride = previousColor;
+                             ^
+    symbol:   variable outputColorTextureOverride
+    location: class RenderSystem
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:189: error: cannot find symbol
+                 RenderSystem.outputDepthTextureOverride = previousDepth;
+                             ^
+    symbol:   variable outputDepthTextureOverride
+    location: class RenderSystem
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/PovBookPauseMixin.java:22: error: cannot find symbol
+        if (((Object)this instanceof BookEditScreen || (Object)this instanceof BookSigningScreen || (Object)this instanceof BookScreen) && PovRecorder.keepBooksRunning()) {
+                                                                               ^
+    symbol:   class BookSigningScreen
+    location: class PovBookPauseMixin
+  Note: Recompile with -Xlint:unchecked for details.
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:231: error: method does not override or implement a method from a supertype
+           @Override
+           ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:236: error: method does not override or implement a method from a supertype
+           @Override
+           ^
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:18: error: cannot find symbol
+  @Mixin({ModelCommandRenderer.class})
+          ^
+    symbol: class ModelCommandRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/PovBookSignScreenAccessor.java:10: error: cannot find symbol
+  @Mixin({BookSigningScreen.class})
+          ^
+    symbol: class BookSigningScreen
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/NametagBehindBlocksMixin.java:18: error: cannot find symbol
+  @Mixin({LabelCommandRenderer.class})
+          ^
+    symbol: class LabelCommandRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:232: error: cannot find symbol
+           public GlyphProvider getGlyphs(StyleSpriteSource source) {
+                                          ^
+    symbol: class StyleSpriteSource
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:232: error: cannot find symbol
+           public GlyphProvider getGlyphs(StyleSpriteSource source) {
+                  ^
+    symbol: class GlyphProvider
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:237: error: cannot find symbol
+           public EffectGlyph getRectangleGlyph() {
+                  ^
+    symbol: class EffectGlyph
+  Note: Some input files use unchecked or unsafe operations.
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mount/MountEditor.java:128: error: cannot find symbol
+           Vec3d camera = client.gameRenderer.getCamera().getCameraPos();
+                                                         ^
+    symbol:   method getCameraPos()
+    location: class Camera
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mount/MountKeyframeType.java:91: error: cannot find symbol
+              Vec3d camera = client.gameRenderer.getCamera().getCameraPos();
+                                                            ^
+    symbol:   method getCameraPos()
+    location: class Camera
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:233: error: cannot find symbol
+              return storage.getGlyphs(false);
+                            ^
+    symbol:   method getGlyphs(boolean)
+    location: variable storage of type FontStorage
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/Guides.java:54: error: cannot find symbol
+              context.createNewRootLayer();
+                     ^
+    symbol:   method createNewRootLayer()
+    location: variable context of type DrawContext
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/Guides.java:55: error: cannot find symbol
+              context.getMatrices().pushMatrix();
+                                   ^
+    symbol:   method pushMatrix()
+    location: class MatrixStack
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/Guides.java:59: error: cannot find symbol
+              context.getMatrices().popMatrix();
+                                   ^
+    symbol:   method popMatrix()
+    location: class MatrixStack
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/camera/CurrentView.java:16: error: cannot find symbol
+        return MinecraftClient.getInstance().gameRenderer.getCamera().getCameraPos();
+                                                                     ^
+    symbol:   method getCameraPos()
+    location: class Camera
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/camera/World.java:57: error: cannot find symbol
+           Vec3d camera = client.gameRenderer.getCamera().getCameraPos();
+                                                         ^
+    symbol:   method getCameraPos()
+    location: class Camera
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/camera/World.java:95: error: cannot find symbol
+        Vec3d p = MinecraftClient.getInstance().gameRenderer.getCamera().getCameraPos();
+                                                                        ^
+    symbol:   method getCameraPos()
+    location: class Camera
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/TextKeyframeType.java:74: error: cannot find symbol
+        Vec3d at = camera.getCameraPos().add(Vec3d.fromPolar(camera.getPitch(), camera.getYaw()).multiply(4.0));
+                         ^
+    symbol:   method getCameraPos()
+    location: variable camera of type Camera
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/TextEditor.java:353: error: cannot find symbol
+           Vec3d cam = MinecraftClient.getInstance().gameRenderer.getCamera().getCameraPos();
+                                                                             ^
+    symbol:   method getCameraPos()
+    location: class Camera
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/WorldTextRenderer.java:74: error: cannot find symbol
+           Vec3d cam = camera.getCameraPos();
+                             ^
+    symbol:   method getCameraPos()
+    location: variable camera of type Camera
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DepthOfField.java:147: error: cannot find symbol
+              Vec3d cam = camera.getCameraPos();
+                                ^
+    symbol:   method getCameraPos()
+    location: variable camera of type Camera
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DepthOfField.java:158: error: cannot find symbol
+        Vec3d cam = camera.getCameraPos();
+                          ^
+    symbol:   method getCameraPos()
+    location: variable camera of type Camera
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DepthOfField.java:169: error: cannot find symbol
+           Vec3d from = camera.getCameraPos();
+                              ^
+    symbol:   method getCameraPos()
+    location: variable camera of type Camera
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:93: error: cannot find symbol
+                    low.getColorAttachmentView(),
+                       ^
+    symbol:   method getColorAttachmentView()
+    location: variable low of type SimpleFramebuffer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:95: error: cannot find symbol
+                    main.getColorAttachmentView(),
+                        ^
+    symbol:   method getColorAttachmentView()
+    location: variable main of type Framebuffer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:97: error: cannot find symbol
+                    main.getDepthAttachmentView(),
+                        ^
+    symbol:   method getDepthAttachmentView()
+    location: variable main of type Framebuffer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:107: error: cannot find symbol
+                    out.getColorAttachmentView(),
+                       ^
+    symbol:   method getColorAttachmentView()
+    location: variable out of type SimpleFramebuffer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:109: error: cannot find symbol
+                    main.getColorAttachmentView(),
+                        ^
+    symbol:   method getColorAttachmentView()
+    location: variable main of type Framebuffer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:111: error: cannot find symbol
+                    main.getDepthAttachmentView(),
+                        ^
+    symbol:   method getDepthAttachmentView()
+    location: variable main of type Framebuffer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:113: error: cannot find symbol
+                    low.getColorAttachmentView(),
+                       ^
+    symbol:   method getColorAttachmentView()
+    location: variable low of type SimpleFramebuffer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:143: error: cannot find symbol
+        try (MappedView view = encoder.mapBuffer(buffer, false, true)) {
+                                      ^
+    symbol:   method mapBuffer(GpuBuffer,boolean,boolean)
+    location: variable encoder of type CommandEncoder
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/dof/DofRenderer.java:170: error: cannot find symbol
+           RenderSystem.bindDefaultUniforms(pass);
+                       ^
+    symbol:   method bindDefaultUniforms(RenderPass)
+    location: class RenderSystem
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:138: error: cannot find symbol
+        context.getMatrices().pushMatrix();
+                             ^
+    symbol:   method pushMatrix()
+    location: class MatrixStack
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:162: error: cannot find symbol
+           context.createNewRootLayer();
+                  ^
+    symbol:   method createNewRootLayer()
+    location: variable context of type DrawContext
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:166: error: cannot find symbol
+        context.getMatrices().popMatrix();
+                             ^
+    symbol:   method popMatrix()
+    location: class MatrixStack
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:195: error: cannot find symbol
+        context.getMatrices().pushMatrix();
+                             ^
+    symbol:   method pushMatrix()
+    location: class MatrixStack
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:208: error: cannot find symbol
+           context.createNewRootLayer();
+                  ^
+    symbol:   method createNewRootLayer()
+    location: variable context of type DrawContext
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:212: error: cannot find symbol
+        context.getMatrices().popMatrix();
+                             ^
+    symbol:   method popMatrix()
+    location: class MatrixStack
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovOverlay.java:289: error: cannot find symbol
+        context.createNewRootLayer();
+               ^
+    symbol:   method createNewRootLayer()
+    location: variable context of type DrawContext
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPanel.java:212: error: cannot find symbol
+        return p.getGameProfile().name() + (PovClient.state(p.getUuid()) != null ? "  ·  POV recorded" : "");
+                                 ^
+    symbol:   method name()
+    location: class GameProfile
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPanel.java:346: error: cannot find symbol
+        ImGui.textUnformatted(target.getGameProfile().name());
+                                                     ^
+    symbol:   method name()
+    location: class GameProfile
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPanel.java:887: error: cannot find symbol
+        if (iconButton('\ue14f', "loadPreset", "Load into " + target.getGameProfile().name())) {
+                                                                                     ^
+    symbol:   method name()
+    location: class GameProfile
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:149: error: cannot find symbol
+                    textureView = device.createTextureView(texture);
+                                        ^
+    symbol:   method createTextureView(GpuTexture)
+    location: variable device of type GpuDevice
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:151: error: cannot find symbol
+                    depthView = device.createTextureView(depth);
+                                      ^
+    symbol:   method createTextureView(GpuTexture)
+    location: variable device of type GpuDevice
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:158: error: cannot find symbol
+                 DiffuseLighting lighting = client.gameRenderer.getDiffuseLighting();
+                                                               ^
+    symbol:   method getDiffuseLighting()
+    location: variable gameRenderer of type GameRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:159: error: cannot find symbol
+                 OrderedRenderCommandQueueImpl queue = client.gameRenderer.getEntityRenderCommandQueue();
+                                                                          ^
+    symbol:   method getEntityRenderCommandQueue()
+    location: variable gameRenderer of type GameRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:160: error: cannot find symbol
+                 RenderDispatcher dispatcher = client.gameRenderer.getEntityRenderDispatcher();
+                                                                  ^
+    symbol:   method getEntityRenderDispatcher()
+    location: variable gameRenderer of type GameRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:170: error: cannot find symbol
+                       cell.animated = STATE.isAnimated();
+                                            ^
+    symbol:   method isAnimated()
+    location: variable STATE of type ItemRenderState
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:171: error: cannot find symbol
+                       lighting.setShaderLights(STATE.isSideLit() ? Type.ITEMS_3D : Type.ITEMS_FLAT);
+                               ^
+    symbol:   method setShaderLights(STATE.isSi[...]_FLAT)
+    location: variable lighting of type DiffuseLighting
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:175: error: cannot find symbol
+                       RenderSystem.enableScissorForRenderTypeDraws(x, 1024 - y - 32, 32, 32);
+                                   ^
+    symbol:   method enableScissorForRenderTypeDraws(int,int,int,int)
+    location: class RenderSystem
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:179: error: cannot find symbol
+                       RenderSystem.disableScissorForRenderTypeDraws();
+                                   ^
+    symbol:   method disableScissorForRenderTypeDraws()
+    location: class RenderSystem
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountCameraMixin.java:62: error: cannot find symbol
+              if (client.player.getEntityPos().squaredDistanceTo(at) > 1.0E-6) {
+                               ^
+    symbol:   method getEntityPos()
+    location: variable player of type ClientPlayerEntity
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PageView.java:38: error: package net.minecraft.storage does not exist
+  import net.minecraft.storage.NbtReadView;
+                              ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:25: error: package net.minecraft.client.render.command does not exist
+  import net.minecraft.client.render.command.OrderedRenderCommandQueueImpl;
+                                            ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:26: error: package net.minecraft.client.render.command does not exist
+  import net.minecraft.client.render.command.RenderDispatcher;
+                                            ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:10: error: package net.minecraft.client.render.command does not exist
+  import net.minecraft.client.render.command.ModelCommandRenderer;
+                                            ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:11: error: package net.minecraft.client.render.command.OrderedRenderCommandQueueImpl does not exist
+  import net.minecraft.client.render.command.OrderedRenderCommandQueueImpl.ModelCommand;
+                                                                          ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/SpectateHandsMixin.java:9: error: package net.minecraft.client.render.command does not exist
+  import net.minecraft.client.render.command.OrderedRenderCommandQueue;
+                                            ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/NametagBehindBlocksMixin.java:12: error: package net.minecraft.client.render.command does not exist
+  import net.minecraft.client.render.command.LabelCommandRenderer;
+                                            ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/WorldTextHookMixin.java:6: error: package net.minecraft.client.render.state does not exist
+  import net.minecraft.client.render.state.WorldRenderState;
+                                          ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountHideHelmetMixin.java:4: error: package net.minecraft.client.render.command does not exist
+  import net.minecraft.client.render.command.OrderedRenderCommandQueue;
+                                            ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountHideHeadItemMixin.java:4: error: package net.minecraft.client.render.command does not exist
+  import net.minecraft.client.render.command.OrderedRenderCommandQueue;
+                                            ^
+  145 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 34s
+1 actionable task: 1 executed

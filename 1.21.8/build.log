@@ -1,0 +1,403 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.17.21
+
+Cannot remap getCurrentWorldOrServerName because it does not exist in any of the targets [] or their parents.
+
+> Task :compileJava
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:16: error: cannot find symbol
+import net.minecraft.client.font.EffectGlyph;
+                                ^
+  symbol:   class EffectGlyph
+  location: package net.minecraft.client.font
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:19: error: cannot find symbol
+import net.minecraft.client.font.GlyphBaker;
+                                ^
+  symbol:   class GlyphBaker
+  location: package net.minecraft.client.font
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:20: error: cannot find symbol
+import net.minecraft.client.font.GlyphProvider;
+                                ^
+  symbol:   class GlyphProvider
+  location: package net.minecraft.client.font
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:25: error: cannot find symbol
+import net.minecraft.client.font.TextRenderer.GlyphsProvider;
+                                             ^
+  symbol:   class GlyphsProvider
+  location: class TextRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:26: error: cannot find symbol
+import net.minecraft.text.StyleSpriteSource;
+                         ^
+  symbol:   class StyleSpriteSource
+  location: package net.minecraft.text
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:25: error: package net.minecraft.client.render.command does not exist
+import net.minecraft.client.render.command.OrderedRenderCommandQueueImpl;
+                                          ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:26: error: package net.minecraft.client.render.command does not exist
+import net.minecraft.client.render.command.RenderDispatcher;
+                                          ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:10: error: package net.minecraft.client.render.command does not exist
+import net.minecraft.client.render.command.ModelCommandRenderer;
+                                          ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:11: error: package net.minecraft.client.render.command.OrderedRenderCommandQueueImpl does not exist
+import net.minecraft.client.render.command.OrderedRenderCommandQueueImpl.ModelCommand;
+                                                                        ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:29: error: type Model does not take parameters
+      Model<?> model,
+           ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:36: error: cannot find symbol
+      @Local(argsOnly = true) ModelCommand<?> command
+                              ^
+  symbol:   class ModelCommand
+  location: class MountModelCommandMixin
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/HotkeyKeyboardMixin.java:7: error: cannot find symbol
+import net.minecraft.client.input.KeyInput;
+                                 ^
+  symbol:   class KeyInput
+  location: package net.minecraft.client.input
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/HotkeyKeyboardMixin.java:21: error: cannot find symbol
+   private void flashbackessentials$hotkeys(long window, int action, KeyInput input, CallbackInfo ci) {
+                                                                     ^
+  symbol:   class KeyInput
+  location: class HotkeyKeyboardMixin
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/SpectateHandsMixin.java:9: error: package net.minecraft.client.render.command does not exist
+import net.minecraft.client.render.command.OrderedRenderCommandQueue;
+                                          ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/SpectateHandsMixin.java:26: error: cannot find symbol
+      float tickDelta, MatrixStack matrices, OrderedRenderCommandQueue consumers, ClientPlayerEntity player, int light, CallbackInfo ci
+                                             ^
+  symbol:   class OrderedRenderCommandQueue
+  location: class SpectateHandsMixin
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/NametagBehindBlocksMixin.java:12: error: package net.minecraft.client.render.command does not exist
+import net.minecraft.client.render.command.LabelCommandRenderer;
+                                          ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/WorldTextHookMixin.java:6: error: package net.minecraft.client.render.state does not exist
+import net.minecraft.client.render.state.WorldRenderState;
+                                        ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/WorldTextHookMixin.java:18: error: cannot find symbol
+                                         boolean translucent, WorldRenderState state, CallbackInfo ci) {
+                                                              ^
+  symbol:   class WorldRenderState
+  location: class WorldTextHookMixin
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountHideHelmetMixin.java:4: error: package net.minecraft.client.render.command does not exist
+import net.minecraft.client.render.command.OrderedRenderCommandQueue;
+                                          ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountHideHelmetMixin.java:23: error: cannot find symbol
+      MatrixStack matrices, OrderedRenderCommandQueue queue, ItemStack stack, EquipmentSlot slot, int light, BipedEntityRenderState state, CallbackInfo ci
+                            ^
+  symbol:   class OrderedRenderCommandQueue
+  location: class MountHideHelmetMixin
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountHideHeadItemMixin.java:4: error: package net.minecraft.client.render.command does not exist
+import net.minecraft.client.render.command.OrderedRenderCommandQueue;
+                                          ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountHideHeadItemMixin.java:21: error: cannot find symbol
+      MatrixStack matrices, OrderedRenderCommandQueue queue, int light, LivingEntityRenderState state, float limbAngle, float limbDistance, CallbackInfo ci
+                            ^
+  symbol:   class OrderedRenderCommandQueue
+  location: class MountHideHeadItemMixin
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:18: error: cannot find symbol
+@Mixin({ModelCommandRenderer.class})
+        ^
+  symbol: class ModelCommandRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/NametagBehindBlocksMixin.java:18: error: cannot find symbol
+@Mixin({LabelCommandRenderer.class})
+        ^
+  symbol: class LabelCommandRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:227: error: cannot find symbol
+         new GlyphBaker(MinecraftClient.getInstance().getTextureManager(), Identifier.of("flashbacktext", "system_font_" + nextId++))
+             ^
+  symbol:   class GlyphBaker
+  location: class SystemFonts
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:230: error: cannot find symbol
+      return new TextRenderer(new GlyphsProvider() {
+                                  ^
+  symbol:   class GlyphsProvider
+  location: class SystemFonts
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:232: error: cannot find symbol
+         public GlyphProvider getGlyphs(StyleSpriteSource source) {
+                                        ^
+  symbol: class StyleSpriteSource
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:232: error: cannot find symbol
+         public GlyphProvider getGlyphs(StyleSpriteSource source) {
+                ^
+  symbol: class GlyphProvider
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:237: error: cannot find symbol
+         public EffectGlyph getRectangleGlyph() {
+                ^
+  symbol: class EffectGlyph
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:231: error: method does not override or implement a method from a supertype
+         @Override
+         ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:233: error: cannot find symbol
+            return storage.getGlyphs(false);
+                          ^
+  symbol:   method getGlyphs(boolean)
+  location: variable storage of type FontStorage
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:236: error: method does not override or implement a method from a supertype
+         @Override
+         ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/markers/EventMarkers.java:208: error: cannot find symbol
+            MarkerPosition position = new MarkerPosition(player.getEyePos().toVector3f(), player.getEntityWorld().getRegistryKey().toString());
+                                                                                                ^
+  symbol:   method getEntityWorld()
+  location: variable player of type ClientPlayerEntity
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovSetup.java:24: error: incompatible types: incompatible parameter types in lambda expression
+            ScreenMouseEvents.afterMouseClick(screen).register((s, click, consumed) -> {
+                                                               ^
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPanel.java:212: error: cannot find symbol
+      return p.getGameProfile().name() + (PovClient.state(p.getUuid()) != null ? "  ·  POV recorded" : "");
+                               ^
+  symbol:   method name()
+  location: class GameProfile
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPanel.java:346: error: cannot find symbol
+      ImGui.textUnformatted(target.getGameProfile().name());
+                                                   ^
+  symbol:   method name()
+  location: class GameProfile
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPanel.java:887: error: cannot find symbol
+      if (iconButton('\ue14f', "loadPreset", "Load into " + target.getGameProfile().name())) {
+                                                                                   ^
+  symbol:   method name()
+  location: class GameProfile
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/InventorySync.java:52: error: cannot find symbol
+            if (track.entity.isRemoved() || track.entity.getEntityWorld() != client.world) {
+                                                        ^
+  symbol:   method getEntityWorld()
+  location: variable entity of type PlayerEntity
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:159: error: cannot find symbol
+               OrderedRenderCommandQueueImpl queue = client.gameRenderer.getEntityRenderCommandQueue();
+               ^
+  symbol:   class OrderedRenderCommandQueueImpl
+  location: class ItemIcons
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:159: error: cannot find symbol
+               OrderedRenderCommandQueueImpl queue = client.gameRenderer.getEntityRenderCommandQueue();
+                                                                        ^
+  symbol:   method getEntityRenderCommandQueue()
+  location: variable gameRenderer of type GameRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:160: error: cannot find symbol
+               RenderDispatcher dispatcher = client.gameRenderer.getEntityRenderDispatcher();
+               ^
+  symbol:   class RenderDispatcher
+  location: class ItemIcons
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:160: error: cannot find symbol
+               RenderDispatcher dispatcher = client.gameRenderer.getEntityRenderDispatcher();
+                                                                ^
+  symbol:   method getEntityRenderDispatcher()
+  location: variable gameRenderer of type GameRenderer
+/home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountCameraMixin.java:62: error: cannot find symbol
+            if (client.player.getEntityPos().squaredDistanceTo(at) > 1.0E-6) {
+                             ^
+  symbol:   method getEntityPos()
+  location: variable player of type ClientPlayerEntity
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+43 errors
+
+> Task :compileJava FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1798438949829.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/flashback-essentials/flashback-essentials/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+> Compilation failed; see the compiler output below.
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:29: error: type Model does not take parameters
+        Model<?> model,
+             ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovSetup.java:24: error: incompatible types: incompatible parameter types in lambda expression
+              ScreenMouseEvents.afterMouseClick(screen).register((s, click, consumed) -> {
+                                                                 ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:16: error: cannot find symbol
+  import net.minecraft.client.font.EffectGlyph;
+                                  ^
+    symbol:   class EffectGlyph
+    location: package net.minecraft.client.font
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:19: error: cannot find symbol
+  import net.minecraft.client.font.GlyphBaker;
+                                  ^
+    symbol:   class GlyphBaker
+    location: package net.minecraft.client.font
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:20: error: cannot find symbol
+  import net.minecraft.client.font.GlyphProvider;
+                                  ^
+    symbol:   class GlyphProvider
+    location: package net.minecraft.client.font
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:25: error: cannot find symbol
+  import net.minecraft.client.font.TextRenderer.GlyphsProvider;
+                                               ^
+    symbol:   class GlyphsProvider
+    location: class TextRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:26: error: cannot find symbol
+  import net.minecraft.text.StyleSpriteSource;
+                           ^
+    symbol:   class StyleSpriteSource
+    location: package net.minecraft.text
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:36: error: cannot find symbol
+        @Local(argsOnly = true) ModelCommand<?> command
+                                ^
+    symbol:   class ModelCommand
+    location: class MountModelCommandMixin
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/HotkeyKeyboardMixin.java:7: error: cannot find symbol
+  import net.minecraft.client.input.KeyInput;
+                                   ^
+    symbol:   class KeyInput
+    location: package net.minecraft.client.input
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/HotkeyKeyboardMixin.java:21: error: cannot find symbol
+     private void flashbackessentials$hotkeys(long window, int action, KeyInput input, CallbackInfo ci) {
+                                                                       ^
+    symbol:   class KeyInput
+    location: class HotkeyKeyboardMixin
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/SpectateHandsMixin.java:26: error: cannot find symbol
+        float tickDelta, MatrixStack matrices, OrderedRenderCommandQueue consumers, ClientPlayerEntity player, int light, CallbackInfo ci
+                                               ^
+    symbol:   class OrderedRenderCommandQueue
+    location: class SpectateHandsMixin
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/WorldTextHookMixin.java:18: error: cannot find symbol
+                                           boolean translucent, WorldRenderState state, CallbackInfo ci) {
+                                                                ^
+    symbol:   class WorldRenderState
+    location: class WorldTextHookMixin
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountHideHelmetMixin.java:23: error: cannot find symbol
+        MatrixStack matrices, OrderedRenderCommandQueue queue, ItemStack stack, EquipmentSlot slot, int light, BipedEntityRenderState state, CallbackInfo ci
+                              ^
+    symbol:   class OrderedRenderCommandQueue
+    location: class MountHideHelmetMixin
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountHideHeadItemMixin.java:21: error: cannot find symbol
+        MatrixStack matrices, OrderedRenderCommandQueue queue, int light, LivingEntityRenderState state, float limbAngle, float limbDistance, CallbackInfo ci
+                              ^
+    symbol:   class OrderedRenderCommandQueue
+    location: class MountHideHeadItemMixin
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:227: error: cannot find symbol
+           new GlyphBaker(MinecraftClient.getInstance().getTextureManager(), Identifier.of("flashbacktext", "system_font_" + nextId++))
+               ^
+    symbol:   class GlyphBaker
+    location: class SystemFonts
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:230: error: cannot find symbol
+        return new TextRenderer(new GlyphsProvider() {
+                                    ^
+    symbol:   class GlyphsProvider
+    location: class SystemFonts
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:159: error: cannot find symbol
+                 OrderedRenderCommandQueueImpl queue = client.gameRenderer.getEntityRenderCommandQueue();
+                 ^
+    symbol:   class OrderedRenderCommandQueueImpl
+    location: class ItemIcons
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:160: error: cannot find symbol
+                 RenderDispatcher dispatcher = client.gameRenderer.getEntityRenderDispatcher();
+                 ^
+    symbol:   class RenderDispatcher
+    location: class ItemIcons
+  Note: Recompile with -Xlint:unchecked for details.
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:231: error: method does not override or implement a method from a supertype
+           @Override
+           ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:236: error: method does not override or implement a method from a supertype
+           @Override
+           ^
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:18: error: cannot find symbol
+  @Mixin({ModelCommandRenderer.class})
+          ^
+    symbol: class ModelCommandRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/NametagBehindBlocksMixin.java:18: error: cannot find symbol
+  @Mixin({LabelCommandRenderer.class})
+          ^
+    symbol: class LabelCommandRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:232: error: cannot find symbol
+           public GlyphProvider getGlyphs(StyleSpriteSource source) {
+                                          ^
+    symbol: class StyleSpriteSource
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:232: error: cannot find symbol
+           public GlyphProvider getGlyphs(StyleSpriteSource source) {
+                  ^
+    symbol: class GlyphProvider
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:237: error: cannot find symbol
+           public EffectGlyph getRectangleGlyph() {
+                  ^
+    symbol: class EffectGlyph
+  Note: Some input files use unchecked or unsafe operations.
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/SystemFonts.java:233: error: cannot find symbol
+              return storage.getGlyphs(false);
+                            ^
+    symbol:   method getGlyphs(boolean)
+    location: variable storage of type FontStorage
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/markers/EventMarkers.java:208: error: cannot find symbol
+              MarkerPosition position = new MarkerPosition(player.getEyePos().toVector3f(), player.getEntityWorld().getRegistryKey().toString());
+                                                                                                  ^
+    symbol:   method getEntityWorld()
+    location: variable player of type ClientPlayerEntity
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPanel.java:212: error: cannot find symbol
+        return p.getGameProfile().name() + (PovClient.state(p.getUuid()) != null ? "  ·  POV recorded" : "");
+                                 ^
+    symbol:   method name()
+    location: class GameProfile
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPanel.java:346: error: cannot find symbol
+        ImGui.textUnformatted(target.getGameProfile().name());
+                                                     ^
+    symbol:   method name()
+    location: class GameProfile
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/PovPanel.java:887: error: cannot find symbol
+        if (iconButton('\ue14f', "loadPreset", "Load into " + target.getGameProfile().name())) {
+                                                                                     ^
+    symbol:   method name()
+    location: class GameProfile
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/InventorySync.java:52: error: cannot find symbol
+              if (track.entity.isRemoved() || track.entity.getEntityWorld() != client.world) {
+                                                          ^
+    symbol:   method getEntityWorld()
+    location: variable entity of type PlayerEntity
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:159: error: cannot find symbol
+                 OrderedRenderCommandQueueImpl queue = client.gameRenderer.getEntityRenderCommandQueue();
+                                                                          ^
+    symbol:   method getEntityRenderCommandQueue()
+    location: variable gameRenderer of type GameRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:160: error: cannot find symbol
+                 RenderDispatcher dispatcher = client.gameRenderer.getEntityRenderDispatcher();
+                                                                  ^
+    symbol:   method getEntityRenderDispatcher()
+    location: variable gameRenderer of type GameRenderer
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountCameraMixin.java:62: error: cannot find symbol
+              if (client.player.getEntityPos().squaredDistanceTo(at) > 1.0E-6) {
+                               ^
+    symbol:   method getEntityPos()
+    location: variable player of type ClientPlayerEntity
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:25: error: package net.minecraft.client.render.command does not exist
+  import net.minecraft.client.render.command.OrderedRenderCommandQueueImpl;
+                                            ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/pov/ItemIcons.java:26: error: package net.minecraft.client.render.command does not exist
+  import net.minecraft.client.render.command.RenderDispatcher;
+                                            ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:10: error: package net.minecraft.client.render.command does not exist
+  import net.minecraft.client.render.command.ModelCommandRenderer;
+                                            ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountModelCommandMixin.java:11: error: package net.minecraft.client.render.command.OrderedRenderCommandQueueImpl does not exist
+  import net.minecraft.client.render.command.OrderedRenderCommandQueueImpl.ModelCommand;
+                                                                          ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/SpectateHandsMixin.java:9: error: package net.minecraft.client.render.command does not exist
+  import net.minecraft.client.render.command.OrderedRenderCommandQueue;
+                                            ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/NametagBehindBlocksMixin.java:12: error: package net.minecraft.client.render.command does not exist
+  import net.minecraft.client.render.command.LabelCommandRenderer;
+                                            ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/WorldTextHookMixin.java:6: error: package net.minecraft.client.render.state does not exist
+  import net.minecraft.client.render.state.WorldRenderState;
+                                          ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountHideHelmetMixin.java:4: error: package net.minecraft.client.render.command does not exist
+  import net.minecraft.client.render.command.OrderedRenderCommandQueue;
+                                            ^
+  /home/runner/work/flashback-essentials/flashback-essentials/src/main/java/com/flashbackessentials/mixin/MountHideHeadItemMixin.java:4: error: package net.minecraft.client.render.command does not exist
+  import net.minecraft.client.render.command.OrderedRenderCommandQueue;
+                                            ^
+  43 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 38s
+1 actionable task: 1 executed

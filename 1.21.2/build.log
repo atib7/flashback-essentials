@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/runner/work/flashback-essentials/flashback-essentials/ci/build.py", line 15, in <module>
+    flashback = max(json.loads(get(f"https://api.modrinth.com/v2/project/flashback/version?{query}")),
+                ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    key=lambda r: r["date_published"])["id"]
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: max() iterable argument is empty
