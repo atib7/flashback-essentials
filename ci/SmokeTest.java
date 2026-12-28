@@ -54,6 +54,9 @@ public final class SmokeTest implements ClientModInitializer {
                                 try {
                                     Class.forName(type, false, loader);
                                     count++;
+                                } catch (ClassNotFoundException missing) {
+                                    if (type.startsWith("net.minecraft.")) failures++;
+                                    System.out.println("SMOKE: not installed or missing: " + type);
                                 } catch (Throwable failure) {
                                     failures++;
                                     StringBuilder why = new StringBuilder();
