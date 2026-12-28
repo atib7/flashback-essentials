@@ -16,5 +16,7 @@ flashback = max(json.loads(get(f"https://api.modrinth.com/v2/project/flashback/v
                 key=lambda r: r["date_published"])["id"]
 if mc != "1.21.11":
     subprocess.check_call([sys.executable, "ci/port.py", mc])
-sys.exit(subprocess.call(["bash", "./gradlew", "build", "--no-daemon", "--console=plain",
-                          f"-Pmc={mc}", f"-Pyarn={yarn}", f"-PfabricApi={fabric_api}", f"-Pflashback={flashback}"]))
+args = [f"-Pmc={mc}", f"-Pyarn={yarn}", f"-PfabricApi={fabric_api}", f"-Pflashback={flashback}"]
+with open("gradle-args.txt", "w") as file:
+    file.write(" ".join(args))
+sys.exit(subprocess.call(["bash", "./gradlew", "build", "--no-daemon", "--console=plain", *args]))

@@ -3,7 +3,7 @@ name: Build
 on:
   push:
     branches: [port]
-    paths: ["src/**", "versions/**", "ci/port.py", "build.gradle", "ci/build.py", ".github/workflows/build.yml"]
+    paths: ["src/**", "versions/**", "ci/port.py", "build.gradle", "ci/build.py", "ci/smoke.sh", "ci/SmokeTest.java", ".github/workflows/build.yml"]
   workflow_dispatch:
 
 permissions:
@@ -23,6 +23,12 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       - env: { MC: "${{ matrix.mc }}" }
         run: mkdir -p "out/$MC"; python3 ci/build.py 2>&1 | tee "out/$MC/build.log"; code=${PIPESTATUS[0]}; cp build/libs/*.jar "out/$MC/" || true; exit $code
+      - name: Start the game with the add-on
+        env: { MC: "${{ matrix.mc }}" }
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -yqq xvfb libgl1-mesa-dri > /dev/null
+          bash ci/smoke.sh
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "${{ matrix.mc }}", path: out/ }
