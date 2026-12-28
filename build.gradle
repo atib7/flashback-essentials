@@ -43,3 +43,8 @@ tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
     options.compilerArgs << '-Xmaxerrs' << '3000'
 }
+
+// A development run does not unpack jars nested inside mods, so add them by hand.
+dependencies {
+    modLocalRuntime fileTree(dir: bundled, include: '**/*.jar')
+}
