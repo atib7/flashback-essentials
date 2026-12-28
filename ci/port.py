@@ -66,3 +66,19 @@ if patch < 11:
          'depth.texture().setTextureFilter(depthSampler, false);\n         pass.bindSampler("DepthSampler", depth);')
     swap(dof, 'pass.bindTexture("BlurSampler", blur, blurSampler);',
          'blur.texture().setTextureFilter(blurSampler, false);\n            pass.bindSampler("BlurSampler", blur);')
+
+
+if patch < 10:
+    # Fabric has no world render events here; hook the world renderer directly.
+    shutil.copy("versions/1.21.9/WorldTextHookMixin.java", ROOT / "mixin/WorldTextHookMixin.java")
+    file = pathlib.Path("src/main/resources/flashbackessentials.mixins.json")
+    data = json.loads(file.read_text())
+    data["client"].append("WorldTextHookMixin")
+    file.write_text(json.dumps(data, indent=2))
+    swap("FlashbackEssentials.java", "import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;\n", "")
+    swap("FlashbackEssentials.java", "      WorldRenderEvents.AFTER_ENTITIES.register(WorldTextRenderer::render);\n", "")
+    text = "WorldTextRenderer.java"
+    swap(text, "import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderContext;\n", "")
+    swap(text, "render(WorldRenderContext context)", "render(VertexConsumerProvider consumers)")
+    swap(text, "renderAll(context.gameRenderer().getCamera(), context.consumers(), new Matrix4f());",
+         "renderAll(MinecraftClient.getInstance().gameRenderer.getCamera(), consumers, new Matrix4f());")
