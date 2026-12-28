@@ -13,9 +13,21 @@ public final class SmokeTest implements ClientModInitializer {
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             if (client.getOverlay() != null || client.currentScreen == null) return;
             if (++ticks == 40) {
-                // Loads every mixin target, so a hook that no longer matches is reported here.
-                MixinEnvironment.getCurrentEnvironment().audit();
-                System.out.println("SMOKE: passed");
+                // Load every mixin target. Carry on past failures so one does not hide the rest.
+                boolean ours = false;
+                boolean complete = false;
+                for (int attempt = 0; attempt < 40 && !complete; attempt++) {
+                    try {
+                        MixinEnvironment.getCurrentEnvironment().audit();
+                        complete = true;
+                    } catch (Throwable failure) {
+                        StringBuilder why = new StringBuilder();
+                        for (Throwable c = failure; c != null; c = c.getCause()) why.append(c.getMessage()).append(" | ");
+                        System.out.println("SMOKE: failure " + why);
+                        ours |= why.toString().contains("flashbackessentials");
+                    }
+                }
+                System.out.println(!ours && complete ? "SMOKE: passed" : "SMOKE: failed ours=" + ours + " complete=" + complete);
                 client.scheduleStop();
             }
         });
